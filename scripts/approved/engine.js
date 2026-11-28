@@ -13,11 +13,12 @@
  const edited=(t,s)=>{const e=s.taskEdits?.[t.id];if(!e||e.reset)return{...t};const x={...t};for(const k of ['title','course','book','chapter','scope'])if(typeof e[k]==='string')x[k]=e[k];if(e.type)x.type=x.displayType=e.type;if(e.scope)x.detail=e.scope;return x;};
  function build(data,state,today){
   const records=state.records||{},moves=state.moves||{},deleted=state.deletedTasks||{};
+  const paperPolicy=data.politicsRevision&&today>=data.politicsRevision.effectiveDate?data.politicsRevision:null,retiredPolitics=new Set(paperPolicy?.retiredTaskIds||[]);
   const done=t=>!!records[t.id]?.done,gone=t=>!!deleted[t.id]?.deleted||!!deleted[t.sourceTask]?.deleted||!!deleted[t.sourceTaskId]?.deleted;
   const flat=data.days.flatMap(d=>d.tasks.map(t=>edited({...t,plannedDate:d.date},state))),activeIds=new Set(flat.map(t=>t.id));
   const extras=[...(data.candidates||[]),...(data.legacyTasks||[])].filter(t=>!activeIds.has(t.id)&&(records[t.id]?.done||moves[t.id]||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset));
   const all=[...flat,...extras.map(t=>edited({...t,history:!(t.candidate||moves[t.id]?.date>=today||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset),plannedDate:t.plannedDate||t.date||today},state)),...(state.custom||[]).map(t=>edited({...t,plannedDate:t.date||today,custom:true},state))];
-  const unique=[...new Map(all.map(t=>[t.id,t])).values()],out=[],pending=[],reviews=[],warnings=[];
+  const unique=[...new Map(all.map(t=>[t.id,t])).values()].filter(t=>!retiredPolitics.has(t.id)||done(t)).map(t=>retiredPolitics.has(t.id)?{...t,history:true,retired:true}:t),out=[],pending=[],reviews=[],warnings=[];
   const currentChoice=state.politics?.approvedChapterName||data.choiceDefault;
   for(const t of unique){
    if(gone(t))continue;
@@ -33,10 +34,11 @@
   }
   // New learning advances in the reviewed daily blocks, never by fictitious
   // minute estimates. One unfinished block uses the next day of that subject.
-  const roots=unique.filter(t=>t.phase==='first'&&!t.history&&!gone(t));
+  const roots=unique.filter(t=>(t.phase==='first'||t.paperMemory)&&!t.history&&!gone(t));
   for(const t of roots){if(!done(t))continue;const anchor=records[t.id].completedOn||today;
-   for(const interval of (data.reviewIntervals||[1,3,7,14])){const id='v3:auto:'+t.sourceId+':'+interval,record=records[id],due=plus(anchor,interval);
-    const child=edited({...t,id,type:'复习',displayType:'复习',phase:'auto-review',plannedDate:due,date:moves[id]?.date||(record?.done?record.scheduledOn||record.completedOn:due),sourceTask:t.id,sourceTaskId:t.id,interval,reviewQuestionType:t.type,knownReview:false,reviewProposal:false,choiceSlot:false,dailyHabit:false,practiceLane:null,scope:'合书回忆本题的要点，再核对遗漏。原题型：【'+t.type+'】。\n'+(t.scope||'')+'\n第'+interval+'天候选回忆，依据实际完成日生成；不用重抄原答案。',manual:!!moves[id],blocked:[]},state);
+   for(const interval of (t.paperMemory?(data.politicsRevision?.reviewIntervals||[1,3,7]):(data.reviewIntervals||[1,3,7,14]))){const id='v3:auto:'+t.sourceId+':'+interval,record=records[id],due=plus(anchor,interval);
+    if(t.paperMemory&&due>data.end)continue;
+    const child=edited({...t,id,type:'复习',displayType:'复习',phase:'auto-review',plannedDate:due,date:moves[id]?.date||(record?.done?record.scheduledOn||record.completedOn:due),sourceTask:t.id,sourceTaskId:t.id,interval,reviewQuestionType:t.type,knownReview:false,reviewProposal:false,choiceSlot:false,dailyHabit:false,practiceLane:null,scope:(t.paperMemory?'只闭卷回忆本组的概念、易混限定词、公式与错因，已会的重复点只核查；不要逐页重背。':'合书回忆本题的要点，再核对遗漏。')+'原题型：【'+t.type+'】。\n'+(t.scope||'')+'\n第'+interval+'天候选回忆，依据实际完成日生成；不用重抄原答案。',manual:!!moves[id],blocked:[]},state);
     if(gone(child))continue;
     if(record?.done||child.manual)out.push(child);else reviews.push(child);
    }
@@ -58,12 +60,21 @@
    }
    for(const t of queue){out.push({...t,date,origin:'待接续'});warnings.push({id:t.id,date,kind:'deadline',text:'任务等待接续，请核对前置安排。'});}
   }
-  const lanes=new Map();for(const t of others){if(t.practiceLane){if(!lanes.has(t.practiceLane))lanes.set(t.practiceLane,[]);lanes.get(t.practiceLane).push(t);}else out.push({...t,date:t.plannedDate<today?today:t.plannedDate});}
+  // Xiao Ba memory follows the reviewed dates, including weekends, one block per day.
+  // Deferred memory does not spill into the four agreed no-new-memory paper days.
+  let nextPaperDay=today;
+  for(const t of others.filter(t=>t.paperMemory).sort((a,b)=>a.plannedDate.localeCompare(b.plannedDate)||(a.order||0)-(b.order||0))){
+   let date=[t.plannedDate,nextPaperDay,today].sort().at(-1);
+   while((data.politicsRevision?.memoryPauseDates||[]).includes(date))date=plus(date,1);
+   out.push({...t,date,rescheduled:date!==t.plannedDate,originalDue:t.plannedDate,origin:date===t.plannedDate?'原计划':'未完成顺延'});
+   nextPaperDay=plus(date,1);
+  }
+  const lanes=new Map();for(const t of others.filter(t=>!t.paperMemory)){if(t.practiceLane){if(!lanes.has(t.practiceLane))lanes.set(t.practiceLane,[]);lanes.get(t.practiceLane).push(t);}else out.push({...t,date:t.plannedDate<today?today:t.plannedDate});}
   for(const lane of lanes.values()){let next=today;for(const t of lane.sort((a,b)=>a.plannedDate.localeCompare(b.plannedDate))){let date=[t.plannedDate,next,today].sort().at(-1);while(weekday(date)===0)date=plus(date,1);out.push({...t,date,rescheduled:date!==t.plannedDate,originalDue:t.plannedDate});next=plus(date,1);}}
   // Recall has its own finite daily slots. An overflow is visible as a deferred
   // recall, rather than piling every past reminder on today's screen.
   const loads=new Map();for(const t of out.filter(t=>t.type==='复习'&&!done(t))){const key=t.date+':'+(t.course==='政治'?'政治':'专业课');loads.set(key,(loads.get(key)||0)+1);}
-  for(const t of reviews.sort((a,b)=>(a.interval===1?0:1)-(b.interval===1?0:1)||a.date.localeCompare(b.date)||(a.interval||0)-(b.interval||0)||(a.order||0)-(b.order||0))){let date=t.date<today?today:t.date,guard=0;if(out.some(w=>w.phase==='writing'&&!w.blocked?.length&&w.date===date&&w.replacesRecallIds?.includes(t.sourceTask)))continue;const kind=t.course==='政治'?'政治':'专业课';while(guard++<370){const cap=kind==='政治'?(weekday(date)===0?1:3):(weekday(date)===0?4:10),key=date+':'+kind;if((loads.get(key)||0)<cap){loads.set(key,(loads.get(key)||0)+1);break;}date=plus(date,1);}out.push({...t,date,rescheduled:date!==t.plannedDate,originalDue:t.plannedDate,afterPlan:date>data.end});if(t.plannedDate<=data.end&&date>data.end)warnings.push({id:t.id,date,kind:'review-deadline',text:'原到期在计划范围内的回忆已因积压顺延到计划之后，需要减量或改期。'});}
+  for(const t of reviews.sort((a,b)=>(a.interval===1?0:1)-(b.interval===1?0:1)||a.date.localeCompare(b.date)||(a.interval||0)-(b.interval||0)||(a.order||0)-(b.order||0))){let date=t.date<today?today:t.date,guard=0;if(out.some(w=>w.phase==='writing'&&!w.blocked?.length&&w.date===date&&w.replacesRecallIds?.includes(t.sourceTask)))continue;const kind=t.course==='政治'?'政治':'专业课';while(guard++<370){const cap=kind==='政治'?(paperPolicy?((paperPolicy.heavyDates||[]).includes(date)?1:3):(weekday(date)===0?1:3)):(weekday(date)===0?4:10),key=date+':'+kind;if((loads.get(key)||0)<cap){loads.set(key,(loads.get(key)||0)+1);break;}date=plus(date,1);}out.push({...t,date,rescheduled:date!==t.plannedDate,originalDue:t.plannedDate,afterPlan:date>data.end});if(t.plannedDate<=data.end&&date>data.end)warnings.push({id:t.id,date,kind:'review-deadline',text:'原到期在计划范围内的回忆已因积压顺延到计划之后，需要减量或改期。'});}
   for(const t of out)if(!done(t)&&t.date>data.end&&t.type!=='复习')warnings.push({id:t.id,date:t.date,kind:'deadline',text:'未完成任务已顺延到原计划结束之后，请减少新增或手动调整。'});
   const manualDays=[...new Set(out.filter(t=>t.manual&&!done(t)&&professional(t.course)).map(t=>t.date))];for(const date of manualDays){const current=out.filter(t=>t.date===date&&!done(t)&&professional(t.course)&&t.type!=='复习');if(new Set(current.map(t=>t.course+':'+(t.blockId||t.id))).size>new Set(current.map(t=>t.course)).size)warnings.push({date,kind:'manual-overlap',text:'手动安排叠加了不同学习日的内容，请核对今天的总量；所选日期会保留。'});}
   // Closed-book practice replaces selected recall, never adds another essay.

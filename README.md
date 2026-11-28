@@ -21,3 +21,10 @@ Render构建：`python3 build.py`，发布目录：`dist`。构建校验压缩�
 数据来源为 `scripts/clear-approved-plan.json`；发布任务生成器为 `scripts/publish-clear-plan.cjs`，浏览器逻辑为 `scripts/clear-runtime.js`。`scripts/test-clear-plan.cjs` 验证教材与真题映射、学习状态、遗忘复测、实际日间隔、旧记录、备份和页面；`sync/test-browser.cjs --domestic` 验证跨设备合并。构建使用已经核查并封装的 `site.zip`。
 
 逐题数据转换与显示逻辑分别为 `scripts/chapter-row-plan.cjs`、`scripts/chapter-row-runtime.js`；当前回归检查为 `scripts/test-chapter-rows.cjs`，`test-clear-plan.cjs` 指向该检查。原主干任务ID与笔记保留，新拆出的题目不自动继承整组的掌握结论。
+
+
+## 政治肖八计划（2026-11-28）
+
+政治从11月28日起改用肖八八套卷与本套重点PDF。第5套11月29日做，第6—8套分别12月1、2、3日做；听课、上传整理、背诵与复习独立记录。每天约90分钟，做题听课日可适当增加。第一至四套PDF已可从任务详情打开，尚未确认背熟；第五至八套页码待资料整理后确定。旧政治任务停止产生待办和未来回忆，原完成记录、笔记与其他六科保持原状。
+
+背诵按明确页码展示，实际完成后生成1、3、7日回忆；超出12月18日的间隔由最后的集中复测承接。未取得对应重点资料的背诵任务有前置限制，不能因资料生成或日期到达自动完成。验证：node scripts/approved/test-politics.cjs 与 node scripts/approved/test-politics-browser.cjs；原有 approved/test.cjs 回归通过。

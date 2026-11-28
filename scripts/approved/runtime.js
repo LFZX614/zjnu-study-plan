@@ -48,4 +48,21 @@
  // complete prior task definitions for notes on any retired task revision.
  const settingsBase=progressSettingsBase;
  renderSettings=function(){settingsBase();const old=new Map(plan.rebalanced.legacyTasks.map(t=>[t.id,t])),active=new Set(plan.flat.map(t=>t.id)),ids=[...new Set([...Object.keys(state.records),...Object.keys(state.notes)])].filter(id=>old.has(id)&&!active.has(id));$('#main').insertAdjacentHTML('beforeend','<details class="book"><summary>此前任务记录与笔记（'+ids.length+'项）</summary><p>原记录保留；整章勾选不自动等同于新拆出的每题已学。</p>'+ids.map(id=>'<details><summary>'+esc(old.get(id).title)+(state.records[id]?.done?' · 已完成':'')+'</summary><p class="progress-detail">'+esc(state.notes[id]||'无笔记')+'</p></details>').join('')+'</details><p class="tiny">当前任务版本：'+esc(plan.rebalanced.revision)+'。已接入五科重梳、政治实际进度和每周三次英语作文。</p>');};
+
+ const politicalSection=section;
+ section=function(course){
+  let html=politicalSection(course);
+  if(course==='政治'&&plan.rebalanced.politicsRevision&&selected>=plan.rebalanced.politicsRevision.effectiveDate&&html){
+   html=html.replace('</div>','</div><p class="tiny">肖八八套重点背诵｜每天约90分钟，做题听课日适当增加。先复习，再背明确页码；旧1000题和手册顺背安排已停用。</p>');
+  }
+  return html;
+ };
+ const politicalOpenTask=openTask;
+ openTask=function(id){
+  politicalOpenTask(id);const t=getTask(id),detail=$('#task-content');
+  if(t?.materialUrl&&detail&&!detail.querySelector('[data-politics-pdf]')){
+   detail.insertAdjacentHTML('beforeend','<div class="move-section" data-politics-pdf><h3>本套背诵资料</h3><a class="secondary" href="'+esc(t.materialUrl)+'" target="_blank" rel="noopener">打开本套重点PDF</a><p class="tiny">按任务标题中的PDF页码背诵。资料已生成不等于已经背熟，完成状态由你实际勾选。</p></div>');
+  }
+ };
+
 })();

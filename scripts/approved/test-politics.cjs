@@ -1,0 +1,48 @@
+
+const fs=require('fs'),path=require('path'),assert=require('assert/strict');
+const root=path.resolve(__dirname,'../..'),d=JSON.parse(fs.readFileSync(path.join(__dirname,'data.json'),'utf8')),E=require('./engine.js');
+const before=JSON.parse(fs.readFileSync('F:/chatgpt/现当代考研/output/政治肖八计划上线-2026-11-28/上线前任务数据.json','utf8'));
+const blank=()=>({records:{},moves:{},notes:{},custom:[],deletedTasks:{},taskEdits:{},politics:{}});
+const nonPolitical=x=>x.days.map(day=>[day.date,day.tasks.filter(t=>t.course!=='政治')]);
+assert.deepEqual(nonPolitical(d),nonPolitical(before),'other subjects changed');
+const flat=d.days.flatMap(x=>x.tasks);
+const fresh=flat.filter(t=>t.paperPlan);
+assert.equal(fresh.length,30);
+assert.equal(fresh.filter(t=>t.paperMemory).length,16);
+for(const [n,date] of [[5,'2026-11-29'],[6,'2026-12-01'],[7,'2026-12-02'],[8,'2026-12-03']]){
+ assert.equal(fresh.find(t=>t.id==='xb28:paper-'+n).plannedDate,date);
+}
+assert(fresh.filter(t=>t.paperMemory&&t.paperNumber<=4).every(t=>/第\d+—\d+页/.test(t.title)&&!/[AB]组/.test(t.title)));
+assert(fresh.filter(t=>t.paperMemory&&t.paperNumber>4).every(t=>t.pageRange===null&&t.requiredTaskIds.length&&/待整理/.test(t.title)));
+let state=blank(),frozen=JSON.stringify(state),out=E.build(d,state,'2026-11-28');
+assert.equal(JSON.stringify(state),frozen);
+assert.equal(out.tasks.length,new Set(out.tasks.map(t=>t.id)).size);
+assert(out.tasks.some(t=>t.id==='xb28:memory-1-0'&&t.date==='2026-11-28'));
+assert(!out.tasks.some(t=>t.course==='政治'&&!t.paperPlan&&!t.history));
+assert(!out.tasks.some(t=>t.phase==='auto-review'&&t.course==='政治'));
+const old=before.days.flatMap(x=>x.tasks).find(t=>t.course==='政治'&&t.type==='背诵');
+state.records[old.id]={done:true,completedOn:'2026-11-20',scheduledOn:'2026-11-20',snapshot:old};state.notes[old.id]='原政治笔记';
+out=E.build(d,state,'2026-11-28');
+assert(out.tasks.some(t=>t.id===old.id&&t.history&&t.retired));
+assert(!out.tasks.some(t=>t.sourceTask===old.id&&!t.history));
+assert.equal(state.notes[old.id],'原政治笔记');
+state=blank();state.records['xb28:memory-1-0']={done:true,completedOn:'2026-11-28',scheduledOn:'2026-11-28'};
+out=E.build(d,state,'2026-11-28');
+assert.deepEqual(out.tasks.filter(t=>t.sourceTask==='xb28:memory-1-0').map(t=>t.interval),[1,3,7]);
+assert.equal(out.tasks.find(t=>t.sourceTask==='xb28:memory-1-0'&&t.interval===1).plannedDate,'2026-11-29');
+state.records['xb28:memory-1-0'].done=false;
+assert(!E.build(d,state,'2026-11-28').tasks.some(t=>t.sourceTask==='xb28:memory-1-0'));
+out=E.build(d,blank(),'2026-11-29');
+assert(!out.tasks.some(t=>t.paperMemory&&t.date==='2026-11-29'));
+assert(out.tasks.some(t=>t.id==='xb28:paper-5'&&t.date==='2026-11-29'));
+out=E.build(d,blank(),'2026-12-04');
+const unavailable=out.tasks.find(t=>t.id==='xb28:memory-5-0');
+assert(unavailable.blocked.includes('xb28:prepare-5'));
+state=blank();state.records['xb28:prepare-5']={done:true,completedOn:'2026-11-30'};
+assert(!E.build(d,state,'2026-12-04').tasks.find(t=>t.id==='xb28:memory-5-0').blocked.length);
+state=blank();state.records['xb28:memory-8-1']={done:true,completedOn:'2026-12-17'};
+out=E.build(d,state,'2026-12-17');
+assert(out.tasks.some(t=>t.sourceTask==='xb28:memory-8-1'&&t.date==='2026-12-18'));
+assert(!out.tasks.some(t=>t.sourceTask==='xb28:memory-8-1'&&t.plannedDate>'2026-12-18'));
+for(let n=1;n<=4;n++)assert(fs.statSync(path.join(root,'dist/materials/politics/xiaoba-'+n+'.pdf')).size>1000);
+console.log('PASS: confirmed paper dates, exact page ranges, pending-material gates, one memory block/day, no early recall, 1/3/7 actual-date recall, undo, retired task history, unchanged other subjects and four PDFs.');
