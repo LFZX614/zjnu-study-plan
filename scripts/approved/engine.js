@@ -18,7 +18,9 @@
   const flat=data.days.flatMap(d=>d.tasks.map(t=>edited({...t,plannedDate:d.date},state))),activeIds=new Set(flat.map(t=>t.id));
   const extras=[...(data.candidates||[]),...(data.legacyTasks||[])].filter(t=>!activeIds.has(t.id)&&(records[t.id]?.done||moves[t.id]||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset));
   const all=[...flat,...extras.map(t=>edited({...t,history:!(t.candidate||moves[t.id]?.date>=today||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset),plannedDate:t.plannedDate||t.date||today},state)),...(state.custom||[]).map(t=>edited({...t,plannedDate:t.date||today,custom:true},state))];
-  const unique=[...new Map(all.map(t=>[t.id,t])).values()].filter(t=>!retiredPolitics.has(t.id)||done(t)).map(t=>retiredPolitics.has(t.id)?{...t,history:true,retired:true}:t),out=[],pending=[],reviews=[],warnings=[];
+  const retiredTheory=new Set(today>=(data.theoryRevision?.effectiveDate||'9999')?data.theoryRevision.retiredTaskIds:[]);
+  const retired=t=>retiredPolitics.has(t.id)||retiredTheory.has(t.id)||retiredTheory.has(t.sourceTask)||retiredTheory.has(t.sourceTaskId);
+  const unique=[...new Map(all.map(t=>[t.id,t])).values()].filter(t=>!retired(t)||done(t)).map(t=>retired(t)?{...t,history:true,retired:true}:t),out=[],pending=[],reviews=[],warnings=[];
   const currentChoice=state.politics?.approvedChapterName||data.choiceDefault;
   for(const t of unique){
    if(gone(t))continue;
@@ -34,10 +36,10 @@
   }
   // New learning advances in the reviewed daily blocks, never by fictitious
   // minute estimates. One unfinished block uses the next day of that subject.
-  const roots=unique.filter(t=>(t.phase==='first'||t.paperMemory)&&!t.history&&!gone(t));
+  const roots=unique.filter(t=>(t.phase==='first'||t.paperMemory)&&!t.noAutoReview&&!t.history&&!gone(t));
   for(const t of roots){if(!done(t))continue;const anchor=records[t.id].completedOn||today;
-   for(const interval of (t.paperMemory?(data.politicsRevision?.reviewIntervals||[1,3,7]):(data.reviewIntervals||[1,3,7,14]))){const id='v3:auto:'+t.sourceId+':'+interval,record=records[id],due=plus(anchor,interval);
-    if(t.paperMemory&&due>data.end)continue;
+   for(const interval of (t.paperMemory?(data.politicsRevision?.reviewIntervals||[1,3,7]):(t.reviewIntervals||data.reviewIntervals||[1,3,7,14]))){const id='v3:auto:'+t.sourceId+':'+interval,record=records[id],due=plus(anchor,interval);
+    if((t.paperMemory||t.theoryBlock)&&due>data.end)continue;
     const child=edited({...t,id,type:'复习',displayType:'复习',phase:'auto-review',plannedDate:due,date:moves[id]?.date||(record?.done?record.scheduledOn||record.completedOn:due),sourceTask:t.id,sourceTaskId:t.id,interval,reviewQuestionType:t.type,knownReview:false,reviewProposal:false,choiceSlot:false,dailyHabit:false,practiceLane:null,scope:(t.paperMemory?'只闭卷回忆本组的概念、易混限定词、公式与错因，已会的重复点只核查；不要逐页重背。':'合书回忆本题的要点，再核对遗漏。')+'原题型：【'+t.type+'】。\n'+(t.scope||'')+'\n第'+interval+'天候选回忆，依据实际完成日生成；不用重抄原答案。',manual:!!moves[id],blocked:[]},state);
     if(gone(child))continue;
     if(record?.done||child.manual)out.push(child);else reviews.push(child);
@@ -45,7 +47,13 @@
   }
   // Undoing a source removes only its future reminders, never completed history.
   const knownIds=new Set([...out,...reviews].map(t=>t.id));for(const[id,r]of Object.entries(records))if(r.done&&id.startsWith('v3:auto:')&&!knownIds.has(id)&&r.snapshot&&!gone(r.snapshot))out.push({...r.snapshot,id,date:moves[id]?.date||r.scheduledOn||r.completedOn,history:true});
-  const learning=pending.filter(t=>t.phase==='first'),others=pending.filter(t=>t.phase!=='first');
+  const theory=pending.filter(t=>t.phase==='first'&&t.theoryBlock),learning=pending.filter(t=>t.phase==='first'&&!t.theoryBlock),others=pending.filter(t=>t.phase!=='first');
+  let nextTheoryDay=today;
+  for(const date of [...new Set(theory.map(t=>t.plannedDate))].sort()){
+   const target=[date,nextTheoryDay,today].sort().at(-1);
+   for(const t of theory.filter(t=>t.plannedDate===date).sort((a,b)=>(a.order||0)-(b.order||0)))out.push({...t,date:target,rescheduled:target!==t.plannedDate,originalDue:t.plannedDate,origin:target===t.plannedDate?'已确认的文学理论安排':'文学理论未完成章节顺延'});
+   nextTheoryDay=plus(target,1);
+  }
   const byCourse=new Map();for(const t of learning){if(!byCourse.has(t.course))byCourse.set(t.course,[]);byCourse.get(t.course).push(t);}
   const substantive=t=>t.type==='论述题'?'L':['简答题','分析题','评论题'].includes(t.type)?'S':null;
   const fits=(items,t)=>{const L=items.filter(x=>substantive(x)==='L').length,S=items.filter(x=>substantive(x)==='S').length,k=substantive(t);if(k==='L')return L===0&&S<=1||L===1&&S===0;if(k==='S')return L===0&&S<3||L===1&&S===0;return items.filter(x=>!substantive(x)).length<4&&(t.type!=='课本梳理'||items.filter(x=>x.type==='课本梳理').length<2);};

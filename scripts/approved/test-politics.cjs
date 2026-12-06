@@ -3,7 +3,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert/strict');
 const root=path.resolve(__dirname,'../..'),d=JSON.parse(fs.readFileSync(path.join(__dirname,'data.json'),'utf8')),E=require('./engine.js');
 const before=JSON.parse(fs.readFileSync('F:/chatgpt/现当代考研/output/政治肖八计划上线-2026-11-28/上线前任务数据.json','utf8'));
 const blank=()=>({records:{},moves:{},notes:{},custom:[],deletedTasks:{},taskEdits:{},politics:{}});
-const nonPolitical=x=>x.days.map(day=>[day.date,day.tasks.filter(t=>t.course!=='政治')]);
+const nonPolitical=x=>x.days.map(day=>[day.date,day.tasks.filter(t=>t.course!=='政治'&&!(d.theoryRevision&&t.course==='文学理论'))]);
 assert.deepEqual(nonPolitical(d),nonPolitical(before),'other subjects changed');
 const flat=d.days.flatMap(x=>x.tasks);
 const fresh=flat.filter(t=>t.paperPlan);

@@ -1,7 +1,15 @@
 (() => {
  const taskLabel=t=>t.type==='复习'?'复习·'+(t.reviewQuestionType||t.originalType||(t.course==='英语'?'单词识记':t.course==='政治'?'背诵':'课本梳理')):t.type;
  const stamp=()=>new Date().toISOString(),professional=c=>['古代文学','现当代文学','外国文学','文学理论','现代汉语'].includes(c);
- initV2=function(){for(const k of ['records','moves','memory','checks','sessions','deletedTasks','taskEdits','chapterChecks'])state[k]||={};state.custom||=[];state.notes||={};state.politics||={};state.politics.index??=0;state.politics.progress||={};plan.legacyClearPlan=plan.clearPlan;delete plan.clearPlan;plan.flat=plan.rebalanced.days.flatMap(d=>d.tasks.map(t=>({...t,date:d.date})));};
+ function applyTheorySchedule(){
+  const policy=plan.rebalanced.theoryRevision;if(!policy)return;
+  state.confirmationRevisions||={};if(state.confirmationRevisions[policy.revision])return;
+  const at=stamp(),ids=new Set(policy.schedule.map(x=>x.id));
+  state.reorderSnapshots||=[];state.reorderSnapshots.push({revision:policy.revision,at,moves:Object.fromEntries(Object.entries(state.moves||{}).filter(([id])=>ids.has(id))),plannedMemory:{}});
+  for(const row of policy.schedule)if(!state.records[row.id]?.done)state.moves[row.id]={date:row.date,updatedAt:at};
+  state.confirmationRevisions[policy.revision]=true;
+ }
+ initV2=function(){for(const k of ['records','moves','memory','checks','sessions','deletedTasks','taskEdits','chapterChecks'])state[k]||={};state.custom||=[];state.notes||={};state.politics||={};state.politics.index??=0;state.politics.progress||={};plan.legacyClearPlan=plan.clearPlan;delete plan.clearPlan;plan.flat=plan.rebalanced.days.flatMap(d=>d.tasks.map(t=>({...t,date:d.date})));applyTheorySchedule();};
  const exportTaskList=()=>{const rows=allTasks();let text='七科任务清单\n生成日期：'+localDate()+'\n依据当前同步进度，与每日清单相同。\n\n';for(const date of [...new Set(rows.map(t=>t.date))].sort()){text+=date+'\n';for(const course of [...new Set(rows.filter(t=>t.date===date).map(t=>t.course))]){text+=course+'\n';for(const t of rows.filter(t=>t.date===date&&t.course===course))text+=(done(t)?'[已完成] ':'[ ] ')+'【'+taskLabel(t)+'】'+t.title+'（'+(t.origin||'复习安排')+'）\n';}text+='\n';}const a=document.createElement('a'),url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));a.href=url;a.download='七科任务清单-'+localDate()+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
  const baseRender=render;
  render=function(){baseRender();if(selected===localDate())history.replaceState(null,'',location.pathname+(location.hash||'#today'));};

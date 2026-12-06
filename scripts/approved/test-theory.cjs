@@ -1,0 +1,12 @@
+const fs=require('fs'),assert=require('assert/strict'),E=require('./engine.js'),d=require('./data.json');
+const blank=()=>({records:{},moves:{},custom:[],deletedTasks:{},notes:{}}),p=d.theoryRevision,flat=d.days.flatMap(x=>x.tasks),tasks=flat.filter(t=>p.scheduledTaskIds.includes(t.id));
+assert.equal(tasks.length,54);assert.equal(new Set(tasks.map(t=>t.id)).size,54);assert.equal(p.blocks.length,13);
+let s=blank(),out=E.build(d,s,'2026-12-06').tasks;
+assert.equal(Object.keys(s.records).length,0);for(const row of p.schedule)assert(out.some(t=>t.id===row.id&&t.date===row.date),row.id);
+assert(!out.some(t=>p.retiredTaskIds.includes(t.id)));assert(!out.some(t=>t.phase==='auto-review'));
+const root=tasks.find(t=>t.type==='名词解释');s.records[root.id]={done:true,completedOn:'2026-12-07',scheduledOn:'2026-12-07'};
+out=E.build(d,s,'2026-12-07').tasks;assert.deepEqual(out.filter(t=>t.sourceTask===root.id).map(t=>t.interval),[1,7]);
+s.records[root.id].completedOn='2026-12-18';assert(!E.build(d,s,'2026-12-18').tasks.some(t=>t.sourceTask===root.id));
+s.records[root.id].done=false;assert(!E.build(d,s,'2026-12-07').tasks.some(t=>t.sourceTask===root.id));
+const retired=d.legacyTasks.find(t=>p.retiredTaskIds.includes(t.id));s.records[retired.id]={done:true,completedOn:'2026-12-01'};assert(E.build(d,s,'2026-12-06').tasks.find(t=>t.id===retired.id)?.history);
+console.log('PASS: 54 theory tasks, 13 daily blocks, no automatic completion, retired history, actual-date review, deadline and undo.');
