@@ -31,6 +31,7 @@
    if(t.choiceSlot&&!done(t)&&!state.taskEdits?.[t.id]?.title){const material=state.politics?.approvedMaterial||'1000题';item.title=material==='1000题'?(state.politics?.approvedChoiceComplete?'1000题｜章节队列已完成，回看错题':currentChoice):material+'｜当前卷选择题';if(material!=='1000题')item.scope='在原来的半小时内完成'+material+'当前卷的选择题练习与订正，不另加1000题。卷次按实际位置；本次勾选不代表整卷已做完。';}
    if(done(t)&&rec.snapshot&&!state.taskEdits?.[t.id]?.title)item.title=rec.snapshot.title||item.title;
    item.origin=manual?(expiredManual?'过期改期未完，继续接续':'手动改期加入'):'原计划';item.previousManualDate=expiredManual?moves[t.id].date:null;
+   if(t.ancientBlock&&moves[t.id]?.sourceRevision===data.ancientRevision?.revision){item.manual=false;item.origin=expiredManual?'古代文学未完成继续接续':'已确认的古代文学安排';}
    if(done(item)||item.history||(manual&&!expiredManual)||item.custom){out.push(item);continue;}
    if(t.type==='复习')reviews.push(item);else pending.push(item);
   }
@@ -47,12 +48,18 @@
   }
   // Undoing a source removes only its future reminders, never completed history.
   const knownIds=new Set([...out,...reviews].map(t=>t.id));for(const[id,r]of Object.entries(records))if(r.done&&id.startsWith('v3:auto:')&&!knownIds.has(id)&&r.snapshot&&!gone(r.snapshot))out.push({...r.snapshot,id,date:moves[id]?.date||r.scheduledOn||r.completedOn,history:true});
-  const theory=pending.filter(t=>t.phase==='first'&&t.theoryBlock),learning=pending.filter(t=>t.phase==='first'&&!t.theoryBlock),others=pending.filter(t=>t.phase!=='first');
+  const theory=pending.filter(t=>t.phase==='first'&&t.theoryBlock),ancient=pending.filter(t=>t.phase==='first'&&t.ancientBlock),learning=pending.filter(t=>t.phase==='first'&&!t.theoryBlock&&!t.ancientBlock),others=pending.filter(t=>t.phase!=='first');
   let nextTheoryDay=today;
   for(const date of [...new Set(theory.map(t=>t.plannedDate))].sort()){
    const target=[date,nextTheoryDay,today].sort().at(-1);
    for(const t of theory.filter(t=>t.plannedDate===date).sort((a,b)=>(a.order||0)-(b.order||0)))out.push({...t,date:target,rescheduled:target!==t.plannedDate,originalDue:t.plannedDate,origin:target===t.plannedDate?'已确认的文学理论安排':'文学理论未完成章节顺延'});
    nextTheoryDay=plus(target,1);
+  }
+  let nextAncientDay=today;
+  for(const date of [...new Set(ancient.map(t=>t.plannedDate))].sort()){
+   const target=[date,nextAncientDay,today].sort().at(-1);
+   for(const t of ancient.filter(t=>t.plannedDate===date).sort((a,b)=>(a.order||0)-(b.order||0)))out.push({...t,date:target,rescheduled:target!==t.plannedDate,originalDue:t.plannedDate,origin:target===t.plannedDate?'已确认的古代文学安排':'古代文学未完成章节顺延'});
+   nextAncientDay=plus(target,1);
   }
   const byCourse=new Map();for(const t of learning){if(!byCourse.has(t.course))byCourse.set(t.course,[]);byCourse.get(t.course).push(t);}
   const substantive=t=>t.type==='论述题'?'L':['简答题','分析题','评论题'].includes(t.type)?'S':null;
