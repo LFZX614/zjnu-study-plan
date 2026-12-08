@@ -18,9 +18,9 @@
   const flat=data.days.flatMap(d=>d.tasks.map(t=>edited({...t,plannedDate:d.date},state))),activeIds=new Set(flat.map(t=>t.id));
   const extras=[...(data.candidates||[]),...(data.legacyTasks||[])].filter(t=>!activeIds.has(t.id)&&(records[t.id]?.done||moves[t.id]||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset));
   const all=[...flat,...extras.map(t=>edited({...t,history:!(t.candidate||moves[t.id]?.date>=today||state.taskEdits?.[t.id]&&!state.taskEdits[t.id].reset),plannedDate:t.plannedDate||t.date||today},state)),...(state.custom||[]).map(t=>edited({...t,plannedDate:t.date||today,custom:true},state))];
-  const retiredTheory=new Set(today>=(data.theoryRevision?.effectiveDate||'9999')?data.theoryRevision.retiredTaskIds:[]);
+  const retiredTheory=new Set([...(today>=(data.theoryRevision?.effectiveDate||'9999')?data.theoryRevision.retiredTaskIds:[]),...(today>=(data.deadlineRevision?.effectiveDate||'9999')?data.deadlineRevision.retiredTaskIds:[])]);
   const retired=t=>retiredPolitics.has(t.id)||retiredTheory.has(t.id)||retiredTheory.has(t.sourceTask)||retiredTheory.has(t.sourceTaskId);
-  const unique=[...new Map(all.map(t=>[t.id,t])).values()].filter(t=>!retired(t)||done(t)).map(t=>retired(t)?{...t,history:true,retired:true}:t),out=[],pending=[],reviews=[],warnings=[];
+  const unique=[...new Map(all.map(t=>[t.id,t])).values()].filter(t=>!retired(t)||done(t)).map(t=>retired(t)?{...t,history:true,retired:true,recallEligible:!!t.recallEligible}:t),out=[],pending=[],reviews=[],warnings=[];
   const currentChoice=state.politics?.approvedChapterName||data.choiceDefault;
   for(const t of unique){
    if(gone(t))continue;
@@ -31,13 +31,15 @@
    if(t.choiceSlot&&!done(t)&&!state.taskEdits?.[t.id]?.title){const material=state.politics?.approvedMaterial||'1000题';item.title=material==='1000题'?(state.politics?.approvedChoiceComplete?'1000题｜章节队列已完成，回看错题':currentChoice):material+'｜当前卷选择题';if(material!=='1000题')item.scope='在原来的半小时内完成'+material+'当前卷的选择题练习与订正，不另加1000题。卷次按实际位置；本次勾选不代表整卷已做完。';}
    if(done(t)&&rec.snapshot&&!state.taskEdits?.[t.id]?.title)item.title=rec.snapshot.title||item.title;
    item.origin=manual?(expiredManual?'过期改期未完，继续接续':'手动改期加入'):'原计划';item.previousManualDate=expiredManual?moves[t.id].date:null;
-   if(t.ancientBlock&&moves[t.id]?.sourceRevision===data.ancientRevision?.revision){item.manual=false;item.origin=expiredManual?'古代文学未完成继续接续':'已确认的古代文学安排';}
+   if(t.fiveCourseBlock&&moves[t.id]?.sourceRevision===data.deadlineRevision?.revision){item.manual=false;item.origin='已确认的五科安排';}
+   if(t.ancientBlock&&!t.fiveCourseBlock&&moves[t.id]?.sourceRevision===data.ancientRevision?.revision){item.manual=false;item.origin=expiredManual?'古代文学未完成继续接续':'已确认的古代文学安排';}
    if(done(item)||item.history||(manual&&!expiredManual)||item.custom){out.push(item);continue;}
+   if(t.fiveCourseBlock){out.push({...item,date:moves[t.id]?.date||t.plannedDate,origin:'已确认的五科安排',fixedSchedule:true});continue;}
    if(t.type==='复习')reviews.push(item);else pending.push(item);
   }
   // New learning advances in the reviewed daily blocks, never by fictitious
   // minute estimates. One unfinished block uses the next day of that subject.
-  const roots=unique.filter(t=>(t.phase==='first'||t.paperMemory)&&!t.noAutoReview&&!t.history&&!gone(t));
+  const roots=unique.filter(t=>(t.phase==='first'||t.paperMemory)&&!t.noAutoReview&&(!t.history||t.recallEligible)&&!gone(t));
   for(const t of roots){if(!done(t))continue;const anchor=records[t.id].completedOn||today;
    for(const interval of (t.paperMemory?(data.politicsRevision?.reviewIntervals||[1,3,7]):(t.reviewIntervals||data.reviewIntervals||[1,3,7,14]))){const id='v3:auto:'+t.sourceId+':'+interval,record=records[id],due=plus(anchor,interval);
     if((t.paperMemory||t.theoryBlock)&&due>data.end)continue;
