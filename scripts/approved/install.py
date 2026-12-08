@@ -37,3 +37,11 @@ plan=json.loads((DIST/'plan.json').read_text(encoding='utf8'))
 plan['politicsChoiceRevision']='politics-xiaoba-20261128'
 plan['politicsMemoryRevision']='politics-xiaoba-20261128'
 (DIST/'plan.json').write_text(json.dumps(plan,ensure_ascii=False,separators=(',',':')),encoding='utf8')
+
+# A confirmation-only import must retain an existing completion's actual date.
+app_path=DIST/'app-v2.js'
+app=app_path.read_text(encoding='utf8')
+old_guard="if(safe(id)&&r&&typeof r.done==='boolean'&&(!state.records[id]||(r.updatedAt||'')>(state.records[id].updatedAt||'')))state.records[id]=r;"
+new_guard="if(safe(id)&&r&&typeof r.done==='boolean'&&!(data.mergeMode==='confirm-completions'&&state.records[id]?.done)&&(!state.records[id]||(r.updatedAt||'')>(state.records[id].updatedAt||'')))state.records[id]=r;"
+assert old_guard in app
+app_path.write_text(app.replace(old_guard,new_guard,1),encoding='utf8')
