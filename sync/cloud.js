@@ -6,7 +6,7 @@
   const domestic=cfg?.provider==='unicloud';
   const configured=!!(cfg?.url?.startsWith('https://')&&(domestic||cfg?.key));
   const metaKey=()=>KEY+'-cloud-'+session.user.id;
-  const snapshot=()=>{const k=KEY+'-cloud-recovery';let a=[];try{a=JSON.parse(localStorage.getItem(k)||'[]')}catch{}a.push({at:new Date().toISOString(),state:clone(state)});localStorage.setItem(k,JSON.stringify(a.slice(-5)))};
+  const snapshot=()=>StudyStorage.snapshot(state);
   function persist(){localStorage.setItem(SESSION,JSON.stringify(session));if(meta)localStorage.setItem(metaKey(),JSON.stringify(meta))}
   function paint(){document.querySelectorAll('[data-cloud-status]').forEach(el=>el.textContent=status);const side=document.querySelector('.side-bottom');if(side&&!side.querySelector('[data-cloud-status]'))side.innerHTML='<span class="live-dot"></span><span data-cloud-status></span><br><button class="text-button" data-view="settings">账号与备份 ↗</button>';document.querySelectorAll('[data-cloud-status]').forEach(el=>el.textContent=status)}
   async function request(path,body,auth=true,method='POST'){
@@ -35,10 +35,11 @@
   }
   function normalize(s){return {records:{},custom:[],notes:{},theme:state.theme,legacy:[],moves:{},memory:{},checks:{},sessions:{},politics:null,...s}}
   function apply(s){state=normalize(s);originalSave();if(plan){initV2();if(!document.querySelector('dialog[open]')&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))render()}}
+  async function preserveAndApply(next){const before=clone(state);await snapshot();apply(StudyMerge.merge(before,clone(state),next));}
   async function pull(){const rows=await request('/rest/v1/study_progress?select=data,revision',null,true,'GET');return rows[0]||{data:{},revision:0}}
   async function connect(mergeLocal){
     status='正在读取云端记录…';paint();
-    const row=await pull();snapshot();
+    const row=await pull();await snapshot();
     meta={base:clone(row.data),revision:row.revision,ready:true};
     const next=mergeLocal?StudyMerge.merge({},clone(state),row.data):row.data;
     localStorage.setItem(OWNER,session.user.id);persist();apply(next);await sync();
@@ -53,24 +54,24 @@
       for(let attempt=0;attempt<5;attempt++){
         const sent=clone(state),merged=StudyMerge.merge(meta.base,sent,row.data);
         if(StudyMerge.same(merged,row.data)){
-          if(!StudyMerge.same(sent,merged)){snapshot();apply(merged)}
-          meta={base:clone(row.data),revision:row.revision,ready:true};persist();status='已同步 · '+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'});return;
+          if(!StudyMerge.same(sent,merged))await preserveAndApply(merged)
+          meta={base:clone(row.data),revision:row.revision,ready:true};persist();const synced=StudyMerge.same(state,row.data);status=synced?(StudyStorage.lastSaveOK?'已同步 · ':'云端已同步，本机尚未保存 · ')+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'}):(StudyStorage.lastSaveOK?'本机已保存 · 等待同步':'最新修改尚未保存，请先导出备份');if(!synced)schedule();return;
         }
         const result=await request('/rest/v1/rpc/sync_study_progress',{expected_revision:row.revision,progress:merged});
         if(!result.ok){row=result;continue}
         // Include edits made while this request was in flight.
         const next=StudyMerge.merge(sent,clone(state),result.data);
-        if(!StudyMerge.same(state,next)){snapshot();apply(next)}
+        if(!StudyMerge.same(state,next))await preserveAndApply(next)
         meta={base:clone(result.data),revision:result.revision,ready:true};persist();
-        status=StudyMerge.same(next,result.data)?'已同步 · '+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'}):'本机已保存 · 等待同步';
-        if(!StudyMerge.same(next,result.data))schedule();return;
+        const actual=clone(state);status=StudyMerge.same(actual,result.data)?(StudyStorage.lastSaveOK?'已同步 · ':'云端已同步，本机尚未保存 · ')+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'}):(StudyStorage.lastSaveOK?'本机已保存 · 等待同步':'最新修改尚未保存，请先导出备份');
+        if(!StudyMerge.same(actual,result.data))schedule();return;
       }
       throw Error('其他设备正在保存，稍后自动重试');
-    }catch(e){status=navigator.onLine?e.message:'离线 · 记录已保存在本机，联网后同步'}
+    }catch(e){status=navigator.onLine?e.message:(StudyStorage.lastSaveOK?'离线 · 记录已保存在本机，联网后同步':'离线 · 最新修改尚未保存，请先导出备份')}
     finally{busy=false;paint()}
   }
   function schedule(){clearTimeout(timer);timer=setTimeout(sync,900)}
-  const originalSave=save;save=function(){originalSave();if(session&&meta?.ready){status='本机已保存 · 等待同步';schedule();paint()}};
+  const originalSave=save;save=function(){const saved=originalSave();if(session&&meta?.ready){status=saved?'本机已保存 · 等待同步':'本机尚未保存 · 正在尝试云端同步';schedule();paint()}return saved};
   const originalRender=render;render=function(){originalRender();if(view==='settings')panel();paint()};
   function panel(){
     const node=document.createElement('section');node.className='setting-row';node.style.cssText='display:block';
@@ -106,8 +107,8 @@
         session=null;meta=null;localStorage.removeItem(SESSION);status='已退出 · 本机记录仍保留';render();
       }
       if(action==='recovery'){
-        const raw=localStorage.getItem(KEY+'-cloud-recovery');if(!raw){toast('暂时没有合并前快照');return}
-        const entries=JSON.parse(raw),last=entries.at(-1);const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify({format:KEY,state:last.state,cloudSnapshots:entries},null,2)],{type:'application/json'}));a.href=url;a.download='study-合并前备份.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+        const entries=await StudyStorage.recovery();if(!entries.length){toast('暂时没有合并前快照');return}
+        const last=entries.at(-1);const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify({format:KEY,state:last.state,cloudSnapshots:entries},null,2)],{type:'application/json'}));a.href=url;a.download='study-合并前备份.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
       }
     }catch(err){status=err.message;toast(status);paint()}
   });
