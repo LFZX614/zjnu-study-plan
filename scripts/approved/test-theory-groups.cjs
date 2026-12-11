@@ -1,0 +1,11 @@
+const fs=require('fs'),assert=require('assert/strict'),E=require('./engine.js');
+const d=require('./data.json'),map=JSON.parse(fs.readFileSync('F:/chatgpt/现当代考研/output/文学理论章节分组-2026-12-11/四天章节任务与映射.json','utf8'));
+const s={records:{},moves:{},notes:{},custom:[],deletedTasks:{}};
+let out=E.build(d,s,'2026-12-11').tasks;
+for(const t of map.newTasks)assert(out.some(x=>x.id===t.id&&x.date===t.date));
+assert(!out.some(t=>map.retiredTaskIds.includes(t.id)));assert.equal(out.filter(t=>t.course==='文学理论'&&t.theoryBlock&&!t.history&&t.phase==='first').length,4);
+const id=map.retiredTaskIds[0];s.records[id]={done:true,completedOn:'2026-12-09',scheduledOn:'2026-12-09'};s.notes[id]='preserve';s.moves[map.retiredTaskIds[1]]={date:'2026-12-13'};
+const before=JSON.stringify(s);out=E.build(d,s,'2026-12-11').tasks;assert.equal(JSON.stringify(s),before);assert(out.find(t=>t.id===id).history);assert(!out.some(t=>t.sourceTask===id));assert(!out.some(t=>t.id===map.retiredTaskIds[1]));
+s.records[map.newTasks[0].id]={done:true,completedOn:'2026-12-11',scheduledOn:'2026-12-11'};out=E.build(d,s,'2026-12-11').tasks;assert(out.some(t=>t.sourceTask===map.newTasks[0].id&&t.interval===1));
+assert.equal(d.deadlineRevision.count,187);assert.equal(d.deadlineRevision.courseCounts['文学理论'],4);assert.deepEqual(JSON.parse(fs.readFileSync('dist/plan.json','utf8')).rebalanced,d);
+console.log('PASS: four dates, old pending tasks removed including moved tasks, history/notes/state preserved, review after real completion, build data matches.');

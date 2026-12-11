@@ -1,5 +1,5 @@
 {
-  "revision": "approved-20261128-politics-xiaoba+theory-20261206+ancient-20261207+five-courses-20261208",
+  "revision": "approved-20261128-politics-xiaoba+theory-20261206+ancient-20261207+five-courses-20261208 +theory-groups-20261211",
   "approvedRevision": "20261119-v3",
   "start": "2026-11-18",
   "end": "2026-12-18",
@@ -11661,161 +11661,6 @@
           "detail": "结合专业教材梳理本题要点，以具体作家作品或诗句解释主要特点；按题型完成理解、分析和回忆。"
         },
         {
-          "id": "theory26:2026-12-06:1",
-          "sourceId": "theory26:2026-12-06:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
-          "date": "2026-12-08",
-          "plannedDate": "2026-12-08",
-          "chapter": "第6章",
-          "section": "第6章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
-          "phase": "first",
-          "blockId": "five26:2026-12-08:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20006,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第6章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-06:2",
-          "sourceId": "theory26:2026-12-06:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
-          "date": "2026-12-08",
-          "plannedDate": "2026-12-08",
-          "chapter": "第6章",
-          "section": "第6章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
-          "phase": "first",
-          "blockId": "five26:2026-12-08:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20007,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-06:1"
-          ],
-          "sourceLocation": "童庆炳第五版第6章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-366",
-          "sourceId": "r2-366",
-          "date": "2026-12-08",
-          "plannedDate": "2026-12-08",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "文学创造的主客体关系",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学创造的主客体关系",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学创造的主客体关系",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第6章",
-          "unit": "T:d45bf999eaa5de6",
-          "phase": "first",
-          "blockId": "five26:2026-12-08:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q256"
-            }
-          ],
-          "order": 20008,
-          "originalType": "简答题",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "框架准备",
-          "sourceLocation": "童庆炳第五版第6章",
-          "section": "第6章",
-          "rank": 6.007,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [37, 43]",
-          "state": "待学",
-          "catalogNumber": 273,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-06:1",
-            "theory26:2026-12-06:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-06:4",
-          "sourceId": "theory26:2026-12-06:4",
-          "course": "文学理论",
-          "type": "填空识记",
-          "displayType": "填空识记",
-          "title": "文学创造主体作家作为生产者的角色",
-          "date": "2026-12-08",
-          "plannedDate": "2026-12-08",
-          "chapter": "第6章",
-          "section": "第6章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文学创造主体作家作为生产者的角色",
-          "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文学创造主体作家作为生产者的角色",
-          "phase": "first",
-          "blockId": "five26:2026-12-08:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20009,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-06:1"
-          ],
-          "sourceLocation": "童庆炳第五版第6章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
           "id": "v4:H:learn:7ddc3d8724d31b5",
           "sourceId": "H:n7",
           "date": "2026-12-08",
@@ -12977,210 +12822,6 @@
           "detail": "结合专业教材梳理本题要点，以具体作家作品或诗句解释主要特点；按题型完成理解、分析和回忆。"
         },
         {
-          "id": "theory26:2026-12-07:1",
-          "sourceId": "theory26:2026-12-07:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
-          "date": "2026-12-09",
-          "plannedDate": "2026-12-09",
-          "chapter": "第7章",
-          "section": "第7章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
-          "phase": "first",
-          "blockId": "five26:2026-12-09:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20031,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第7章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-07:2",
-          "sourceId": "theory26:2026-12-07:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
-          "date": "2026-12-09",
-          "plannedDate": "2026-12-09",
-          "chapter": "第7章",
-          "section": "第7章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
-          "phase": "first",
-          "blockId": "five26:2026-12-09:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20032,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-07:1"
-          ],
-          "sourceLocation": "童庆炳第五版第7章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-100",
-          "sourceId": "r2-100",
-          "date": "2026-12-09",
-          "plannedDate": "2026-12-09",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "艺术发现",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术发现",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术发现",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第7章",
-          "unit": "T:8fd3f0dbb0599fd",
-          "phase": "first",
-          "blockId": "five26:2026-12-09:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q223"
-            },
-            {
-              "id": "Q302"
-            }
-          ],
-          "order": 20033,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释、填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第7章",
-          "section": "第7章",
-          "rank": 7.008,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [46, 48]",
-          "state": "待学",
-          "catalogNumber": 275,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-07:1",
-            "theory26:2026-12-07:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v5:supplement-328",
-          "course": "文学理论",
-          "type": "名词解释",
-          "title": "艺术构思",
-          "section": "第7章",
-          "rank": 7.0075,
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术构思",
-          "evidence": [],
-          "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本48—51页",
-          "state": "待学",
-          "originalType": "名词解释",
-          "catalogNumber": 274,
-          "plannedDate": "2026-12-09",
-          "sourceId": "catalog:supplement-328",
-          "displayType": "名词解释",
-          "reviewQuestionType": null,
-          "phase": "first",
-          "knownReview": false,
-          "reviewProposal": false,
-          "revision": "five-courses-20261208-before18-v1",
-          "order": 20034,
-          "scopeVersion": 2,
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第7章",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术构思",
-          "hideEstimate": true,
-          "unit": "catalog:supplement-328",
-          "requiredTaskIds": [
-            "theory26:2026-12-07:1",
-            "theory26:2026-12-07:2"
-          ],
-          "reviewRefs": [],
-          "date": "2026-12-09",
-          "blockId": "five26:2026-12-09:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "sourceLocation": "童庆炳第五版第7章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-07:5",
-          "sourceId": "theory26:2026-12-07:5",
-          "course": "文学理论",
-          "type": "论述题",
-          "displayType": "论述题",
-          "title": "结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
-          "date": "2026-12-09",
-          "plannedDate": "2026-12-09",
-          "chapter": "第7章",
-          "section": "第7章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
-          "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
-          "phase": "first",
-          "blockId": "five26:2026-12-09:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20035,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-07:1"
-          ],
-          "sourceLocation": "童庆炳第五版第7章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
           "id": "v4:H:learn:8f1978854648cd8",
           "sourceId": "H:n8",
           "date": "2026-12-09",
@@ -14056,282 +13697,6 @@
           "fiveCourseBlock": true
         },
         {
-          "id": "theory26:2026-12-08:1",
-          "sourceId": "theory26:2026-12-08:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "chapter": "第8章",
-          "section": "第8章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20056,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第8章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-08:2",
-          "sourceId": "theory26:2026-12-08:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "chapter": "第8章",
-          "section": "第8章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20057,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-08:1"
-          ],
-          "sourceLocation": "童庆炳第五版第8章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-101",
-          "sourceId": "r2-101",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "艺术概括",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术概括",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术概括",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第8章",
-          "unit": "T:b3774103d6acdb8",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q267"
-            }
-          ],
-          "order": 20058,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第8章",
-          "section": "第8章",
-          "rank": 8.011,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [57, 58]",
-          "state": "待学",
-          "catalogNumber": 278,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-08:1",
-            "theory26:2026-12-08:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-105",
-          "sourceId": "r2-105",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "诗意的裁判",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】诗意的裁判",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】诗意的裁判",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第8章",
-          "unit": "T:b3774103d6acdb8",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q360"
-            }
-          ],
-          "order": 20059,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第8章",
-          "section": "第8章",
-          "rank": 8.012,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [58, 60]",
-          "state": "待学",
-          "catalogNumber": 279,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-08:1",
-            "theory26:2026-12-08:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-106",
-          "sourceId": "r2-106",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "艺术真实的主要特征",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】艺术真实的主要特征",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】艺术真实的主要特征",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第8章",
-          "unit": "T:b3774103d6acdb8",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q365"
-            }
-          ],
-          "order": 20060,
-          "originalType": "简答题",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "重点准备",
-          "sourceLocation": "童庆炳第五版第8章",
-          "section": "第8章",
-          "rank": 8.01,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [56, 59]",
-          "state": "待学",
-          "catalogNumber": 277,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-08:1",
-            "theory26:2026-12-08:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-166",
-          "sourceId": "r2-166",
-          "date": "2026-12-10",
-          "plannedDate": "2026-12-10",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "如何科学理解“有意味的形式”",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何科学理解“有意味的形式”",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何科学理解“有意味的形式”",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第8章",
-          "unit": "T:b3774103d6acdb8",
-          "phase": "first",
-          "blockId": "five26:2026-12-10:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q318"
-            }
-          ],
-          "order": 20061,
-          "originalType": "简答题",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "重点准备",
-          "sourceLocation": "童庆炳第五版第8章",
-          "section": "第8章",
-          "rank": 8.013,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [61, 61]",
-          "state": "待学",
-          "catalogNumber": 280,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-08:1",
-            "theory26:2026-12-08:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
           "id": "v4:H:learn:59872764ec32718",
           "sourceId": "H:n10",
           "date": "2026-12-10",
@@ -15159,175 +14524,6 @@
           "detail": "结合专业教材梳理本题要点，以具体作家作品或诗句解释主要特点；按题型完成理解、分析和回忆。"
         },
         {
-          "id": "theory26:2026-12-09:1",
-          "sourceId": "theory26:2026-12-09:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
-          "date": "2026-12-11",
-          "plannedDate": "2026-12-11",
-          "chapter": "第9章",
-          "section": "第9章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
-          "phase": "first",
-          "blockId": "five26:2026-12-11:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20080,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第9章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-09:2",
-          "sourceId": "theory26:2026-12-09:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
-          "date": "2026-12-11",
-          "plannedDate": "2026-12-11",
-          "chapter": "第9章",
-          "section": "第9章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
-          "phase": "first",
-          "blockId": "five26:2026-12-11:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20081,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-09:1"
-          ],
-          "sourceLocation": "童庆炳第五版第9章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v5:supplement-329",
-          "course": "文学理论",
-          "type": "简答题",
-          "title": "现实型、理想型与象征型文学的区别",
-          "section": "第9章",
-          "rank": 9,
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】现实型、理想型与象征型文学的区别",
-          "evidence": [],
-          "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本64—65页",
-          "state": "待学",
-          "originalType": "简答题",
-          "catalogNumber": 281,
-          "plannedDate": "2026-12-11",
-          "sourceId": "catalog:supplement-329",
-          "displayType": "简答题",
-          "reviewQuestionType": null,
-          "phase": "first",
-          "knownReview": false,
-          "reviewProposal": false,
-          "revision": "five-courses-20261208-before18-v1",
-          "order": 20082,
-          "scopeVersion": 2,
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第9章",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】现实型、理想型与象征型文学的区别",
-          "hideEstimate": true,
-          "unit": "catalog:supplement-329",
-          "requiredTaskIds": [
-            "theory26:2026-12-09:1",
-            "theory26:2026-12-09:2"
-          ],
-          "reviewRefs": [],
-          "date": "2026-12-11",
-          "blockId": "five26:2026-12-11:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "sourceLocation": "童庆炳第五版第9章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-108",
-          "sourceId": "r2-108",
-          "date": "2026-12-11",
-          "plannedDate": "2026-12-11",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "剧本",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】剧本",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】剧本",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第9章",
-          "unit": "T:97905f46927e35e",
-          "phase": "first",
-          "blockId": "five26:2026-12-11:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q218"
-            },
-            {
-              "id": "Q313"
-            }
-          ],
-          "order": 20083,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题、名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第9章",
-          "section": "第9章",
-          "rank": 9.014,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [65, 68]",
-          "state": "待学",
-          "catalogNumber": 282,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-09:1",
-            "theory26:2026-12-09:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
           "id": "v5:supplement-338",
           "course": "现代汉语",
           "type": "分析题",
@@ -15794,6 +14990,37 @@
           "date": "2026-12-11",
           "blockId": "five26:2026-12-11:外国文学",
           "fiveCourseBlock": true
+        },
+        {
+          "id": "theory-group-20261211:1",
+          "sourceId": "theory-group-20261211:1",
+          "course": "文学理论",
+          "type": "课本梳理",
+          "displayType": "课本梳理",
+          "title": "第六至八章｜文学创造",
+          "date": "2026-12-11",
+          "plannedDate": "2026-12-11",
+          "chapter": "第6—8章",
+          "section": "第6—8章",
+          "book": "童庆炳《文学理论教程》第五版",
+          "scope": "文学创造作为特殊的精神生产；文学创造过程；文学创造的价值追求。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。",
+          "phase": "first",
+          "blockId": "theory-group-20261211:1",
+          "theoryBlock": true,
+          "fiveCourseBlock": true,
+          "noAutoReview": false,
+          "reviewIntervals": [
+            1,
+            7
+          ],
+          "order": 20000,
+          "scopeVersion": 1,
+          "revision": "theory-groups-20261211",
+          "hideEstimate": true,
+          "reviewProposal": false,
+          "knownReview": false,
+          "requiredTaskIds": [],
+          "detail": "文学创造作为特殊的精神生产；文学创造过程；文学创造的价值追求。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。"
         }
       ],
       "approvedCourses": [
@@ -16155,318 +15382,6 @@
           "reviewProposal": false,
           "requiredTaskIds": [],
           "ancientBlock": true,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-10:1",
-          "sourceId": "theory26:2026-12-10:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "chapter": "第10章",
-          "section": "第10章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20102,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第10章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-10:2",
-          "sourceId": "theory26:2026-12-10:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《祝福》片段，分析文学文本的三个层次及其联系",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "chapter": "第10章",
-          "section": "第10章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》片段，分析文学文本的三个层次及其联系",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》片段，分析文学文本的三个层次及其联系",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20103,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1"
-          ],
-          "sourceLocation": "童庆炳第五版第10章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-167",
-          "sourceId": "r2-167",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "文学典型",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学典型",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学典型",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第10章",
-          "unit": "T:1c9cb185e816ef4",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q361"
-            }
-          ],
-          "order": 20104,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第10章",
-          "section": "第10章",
-          "rank": 10.016,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [75, 77]",
-          "state": "待学",
-          "catalogNumber": 284,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1",
-            "theory26:2026-12-10:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:65b893b0700cbae",
-          "sourceId": "T:t14",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "意境",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】意境",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】意境",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第10章",
-          "unit": "T:1c9cb185e816ef4",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [],
-          "order": 20105,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "底本与所给教材的配套设问，不冒称浙师大原题",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第10章",
-          "section": "第10章",
-          "rank": 10.017,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [78, 79]",
-          "state": "待学",
-          "catalogNumber": 285,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1",
-            "theory26:2026-12-10:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:7fb103c1581f2da",
-          "sourceId": "T:t15",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "审美意象",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】审美意象",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】审美意象",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第10章",
-          "unit": "T:1c9cb185e816ef4",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q217"
-            }
-          ],
-          "order": 20106,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第10章",
-          "section": "第10章",
-          "rank": 10.018,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [80, 81]",
-          "state": "待学",
-          "catalogNumber": 286,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1",
-            "theory26:2026-12-10:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-367",
-          "course": "文学理论",
-          "type": "简答题",
-          "title": "文学典型、意境与审美意象的区别",
-          "unit": "B120",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第10章",
-          "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本75—81页",
-          "tier": "教材主干，非高频原题",
-          "priority": "重点",
-          "priorityBasis": "教材专章／专节主干，篇幅层级较高",
-          "evidence": [],
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学典型、意境与审美意象的区别",
-          "studyRole": "主干准备",
-          "family": "B120:审美意象",
-          "depth": "完整答案、论证与作品例证",
-          "phase": "first",
-          "date": "2026-12-12",
-          "estimate": 40,
-          "displayType": "简答题",
-          "originalDate": "2026-11-24",
-          "originalIndex": 51,
-          "token": "2026-11-24:first:r2-367",
-          "sourceId": "r2-367",
-          "order": 20107,
-          "role": "",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学典型、意境与审美意象的区别",
-          "plannedDate": "2026-12-12",
-          "section": "第10章",
-          "rank": 10.019,
-          "state": "待学",
-          "originalType": "简答题",
-          "catalogNumber": 287,
-          "reviewQuestionType": null,
-          "knownReview": false,
-          "reviewProposal": false,
-          "revision": "five-courses-20261208-before18-v1",
-          "scopeVersion": 2,
-          "hideEstimate": true,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1",
-            "theory26:2026-12-10:2"
-          ],
-          "reviewRefs": [],
-          "blockId": "five26:2026-12-12:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "sourceLocation": "童庆炳第五版第10章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-10:7",
-          "sourceId": "theory26:2026-12-10:7",
-          "course": "文学理论",
-          "type": "论述题",
-          "displayType": "论述题",
-          "title": "结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
-          "date": "2026-12-12",
-          "plannedDate": "2026-12-12",
-          "chapter": "第10章",
-          "section": "第10章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
-          "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
-          "phase": "first",
-          "blockId": "five26:2026-12-12:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20108,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-10:1"
-          ],
-          "sourceLocation": "童庆炳第五版第10章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
           "fiveCourseBlock": true
         },
         {
@@ -16901,6 +15816,37 @@
           "reviewProposal": false,
           "requiredTaskIds": [],
           "fiveCourseBlock": true
+        },
+        {
+          "id": "theory-group-20261211:2",
+          "sourceId": "theory-group-20261211:2",
+          "course": "文学理论",
+          "type": "课本梳理",
+          "displayType": "课本梳理",
+          "title": "第九、十章｜文学作品与形象",
+          "date": "2026-12-12",
+          "plannedDate": "2026-12-12",
+          "chapter": "第9—10章",
+          "section": "第9—10章",
+          "book": "童庆炳《文学理论教程》第五版",
+          "scope": "文学作品的类型和体裁；文本层次；文学典型、意境与审美意象。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。",
+          "phase": "first",
+          "blockId": "theory-group-20261211:2",
+          "theoryBlock": true,
+          "fiveCourseBlock": true,
+          "noAutoReview": false,
+          "reviewIntervals": [
+            1,
+            7
+          ],
+          "order": 20001,
+          "scopeVersion": 1,
+          "revision": "theory-groups-20261211",
+          "hideEstimate": true,
+          "reviewProposal": false,
+          "knownReview": false,
+          "requiredTaskIds": [],
+          "detail": "文学作品的类型和体裁；文本层次；文学典型、意境与审美意象。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。"
         }
       ],
       "approvedCourses": [
@@ -17246,179 +16192,6 @@
           "reviewRefs": [],
           "blockId": "five26:2026-12-13:古代文学",
           "ancientBlock": true,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-11:1",
-          "sourceId": "theory26:2026-12-11:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
-          "date": "2026-12-13",
-          "plannedDate": "2026-12-13",
-          "chapter": "第11章",
-          "section": "第11章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
-          "phase": "first",
-          "blockId": "five26:2026-12-13:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20126,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第11章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-11:2",
-          "sourceId": "theory26:2026-12-11:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
-          "date": "2026-12-13",
-          "plannedDate": "2026-12-13",
-          "chapter": "第11章",
-          "section": "第11章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
-          "phase": "first",
-          "blockId": "five26:2026-12-13:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20127,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-11:1"
-          ],
-          "sourceLocation": "童庆炳第五版第11章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-168",
-          "sourceId": "r2-168",
-          "date": "2026-12-13",
-          "plannedDate": "2026-12-13",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "叙事",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】叙事",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】叙事",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第11章",
-          "unit": "T:524881bcbb823ae",
-          "phase": "first",
-          "blockId": "five26:2026-12-13:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q224"
-            },
-            {
-              "id": "Q352"
-            }
-          ],
-          "order": 20128,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释、填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第11章",
-          "section": "第11章",
-          "rank": 11.019,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [85, 89]",
-          "state": "待学",
-          "catalogNumber": 289,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-11:1",
-            "theory26:2026-12-11:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:0db722a52bc977d",
-          "sourceId": "T:t17",
-          "date": "2026-12-13",
-          "plannedDate": "2026-12-13",
-          "course": "文学理论",
-          "type": "填空识记",
-          "displayType": "填空识记",
-          "title": "零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
-          "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
-          "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第11章",
-          "unit": "T:524881bcbb823ae",
-          "phase": "first",
-          "blockId": "five26:2026-12-13:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q303"
-            }
-          ],
-          "order": 20129,
-          "originalType": "填空识记",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第11章",
-          "section": "第11章",
-          "rank": 11.02,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [88, 89]",
-          "state": "待学",
-          "catalogNumber": 290,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-11:1"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
           "fiveCourseBlock": true
         },
         {
@@ -17979,6 +16752,37 @@
           "reviewProposal": false,
           "requiredTaskIds": [],
           "fiveCourseBlock": true
+        },
+        {
+          "id": "theory-group-20261211:3",
+          "sourceId": "theory-group-20261211:3",
+          "course": "文学理论",
+          "type": "课本梳理",
+          "displayType": "课本梳理",
+          "title": "第十一至十三章｜叙事、抒情与风格",
+          "date": "2026-12-13",
+          "plannedDate": "2026-12-13",
+          "chapter": "第11—13章",
+          "section": "第11—13章",
+          "book": "童庆炳《文学理论教程》第五版",
+          "scope": "叙事性作品；抒情性作品；文学风格。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。",
+          "phase": "first",
+          "blockId": "theory-group-20261211:3",
+          "theoryBlock": true,
+          "fiveCourseBlock": true,
+          "noAutoReview": false,
+          "reviewIntervals": [
+            1,
+            7
+          ],
+          "order": 20002,
+          "scopeVersion": 1,
+          "revision": "theory-groups-20261211",
+          "hideEstimate": true,
+          "reviewProposal": false,
+          "knownReview": false,
+          "requiredTaskIds": [],
+          "detail": "叙事性作品；抒情性作品；文学风格。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。"
         }
       ],
       "approvedCourses": [
@@ -18418,318 +17222,6 @@
           "fiveCourseBlock": true
         },
         {
-          "id": "theory26:2026-12-12:1",
-          "sourceId": "theory26:2026-12-12:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第12章",
-          "section": "第12章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20152,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第12章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-12:2",
-          "sourceId": "theory26:2026-12-12:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第12章",
-          "section": "第12章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20153,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-12:1"
-          ],
-          "sourceLocation": "童庆炳第五版第12章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-12:3",
-          "sourceId": "theory26:2026-12-12:3",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "抒情内容与抒情话语的关系（配诗歌例证）",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第12章",
-          "section": "第12章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】抒情内容与抒情话语的关系（配诗歌例证）",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】抒情内容与抒情话语的关系（配诗歌例证）",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20154,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-12:1",
-            "theory26:2026-12-12:2"
-          ],
-          "sourceLocation": "童庆炳第五版第12章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-13:1",
-          "sourceId": "theory26:2026-12-13:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第13章",
-          "section": "第13章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20155,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第13章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-13:2",
-          "sourceId": "theory26:2026-12-13:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第13章",
-          "section": "第13章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20156,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-13:1"
-          ],
-          "sourceLocation": "童庆炳第五版第13章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-198",
-          "sourceId": "r2-198",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "文学风格",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学风格",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学风格",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第13章",
-          "unit": "T:577e966b14a6b5c",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q268"
-            }
-          ],
-          "order": 20157,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第13章",
-          "section": "第13章",
-          "rank": 13.021,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 103]",
-          "state": "待学",
-          "catalogNumber": 293,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-13:1",
-            "theory26:2026-12-13:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-103",
-          "sourceId": "r2-103",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "创作个性",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】创作个性",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】创作个性",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第13章",
-          "unit": "T:577e966b14a6b5c",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q314"
-            }
-          ],
-          "order": 20158,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第13章",
-          "section": "第13章",
-          "rank": 13.022,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 100]",
-          "state": "待学",
-          "catalogNumber": 294,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-13:1",
-            "theory26:2026-12-13:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-13:5",
-          "sourceId": "theory26:2026-12-13:5",
-          "course": "文学理论",
-          "type": "论述题",
-          "displayType": "论述题",
-          "title": "结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
-          "date": "2026-12-14",
-          "plannedDate": "2026-12-14",
-          "chapter": "第13章",
-          "section": "第13章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
-          "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
-          "phase": "first",
-          "blockId": "five26:2026-12-14:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20159,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-13:1"
-          ],
-          "sourceLocation": "童庆炳第五版第13章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
           "id": "v5:supplement-342",
           "course": "现代汉语",
           "type": "分析题",
@@ -18998,6 +17490,37 @@
           "date": "2026-12-14",
           "blockId": "five26:2026-12-14:外国文学",
           "fiveCourseBlock": true
+        },
+        {
+          "id": "theory-group-20261211:4",
+          "sourceId": "theory-group-20261211:4",
+          "course": "文学理论",
+          "type": "课本梳理",
+          "displayType": "课本梳理",
+          "title": "第十四至十六章｜接受与批评",
+          "date": "2026-12-14",
+          "plannedDate": "2026-12-14",
+          "chapter": "第14—16章",
+          "section": "第14—16章",
+          "book": "童庆炳《文学理论教程》第五版",
+          "scope": "文学消费与接受的性质；文学接受过程；文学批评。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。",
+          "phase": "first",
+          "blockId": "theory-group-20261211:4",
+          "theoryBlock": true,
+          "fiveCourseBlock": true,
+          "noAutoReview": false,
+          "reviewIntervals": [
+            1,
+            7
+          ],
+          "order": 20003,
+          "scopeVersion": 1,
+          "revision": "theory-groups-20261211",
+          "hideEstimate": true,
+          "reviewProposal": false,
+          "knownReview": false,
+          "requiredTaskIds": [],
+          "detail": "文学消费与接受的性质；文学接受过程；文学批评。\n按章节综合学习：串清框架；按真题整理名词解释与简答并背诵；理解论述所需原理；结合作品脱稿分析；完成本组论述实践。可联系前面已学内容。"
         }
       ],
       "approvedCourses": [
@@ -19397,354 +17920,6 @@
           "reviewRefs": [],
           "blockId": "five26:2026-12-15:古代文学",
           "ancientBlock": true,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-14:1",
-          "sourceId": "theory26:2026-12-14:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "chapter": "第14章",
-          "section": "第14章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20174,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第14章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-14:2",
-          "sourceId": "theory26:2026-12-14:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "chapter": "第14章",
-          "section": "第14章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20175,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-14:1"
-          ],
-          "sourceLocation": "童庆炳第五版第14章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-200",
-          "sourceId": "r2-200",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "文学消费制约文学生产的主要方面",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学消费制约文学生产的主要方面",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学消费制约文学生产的主要方面",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第14章",
-          "unit": "T:e677425ddca224b",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q219"
-            },
-            {
-              "id": "Q272"
-            }
-          ],
-          "order": 20176,
-          "originalType": "简答题",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题、简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "重点准备",
-          "sourceLocation": "童庆炳第五版第14章",
-          "section": "第14章",
-          "rank": 14.023,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [108, 111]",
-          "state": "待学",
-          "catalogNumber": 295,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-14:1",
-            "theory26:2026-12-14:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-15:1",
-          "sourceId": "theory26:2026-12-15:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "chapter": "第15章",
-          "section": "第15章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20177,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第15章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-15:2",
-          "sourceId": "theory26:2026-12-15:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "chapter": "第15章",
-          "section": "第15章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20178,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-15:1"
-          ],
-          "sourceLocation": "童庆炳第五版第15章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:67eb4ff7d286bde",
-          "sourceId": "T:t21",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "期待视野",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】期待视野",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】期待视野",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第15章",
-          "unit": "T:1d1ede2370b3ab4",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q349"
-            }
-          ],
-          "order": 20179,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第15章",
-          "section": "第15章",
-          "rank": 15.024,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [120, 123]",
-          "state": "待学",
-          "catalogNumber": 296,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-15:1",
-            "theory26:2026-12-15:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:4fb6c1f23df290f",
-          "sourceId": "T:t22",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "course": "文学理论",
-          "type": "名词解释",
-          "displayType": "名词解释",
-          "title": "召唤结构",
-          "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】召唤结构",
-          "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】召唤结构",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第15章",
-          "unit": "T:1d1ede2370b3ab4",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q304"
-            }
-          ],
-          "order": 20180,
-          "originalType": "名词解释",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第15章",
-          "section": "第15章",
-          "rank": 15.025,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [122, 123]",
-          "state": "待学",
-          "catalogNumber": 297,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-15:1",
-            "theory26:2026-12-15:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 5,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:4d5ba75186ffae1",
-          "sourceId": "T:t23",
-          "date": "2026-12-15",
-          "plannedDate": "2026-12-15",
-          "course": "文学理论",
-          "type": "填空识记",
-          "displayType": "填空识记",
-          "title": "文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
-          "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
-          "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第15章",
-          "unit": "T:1d1ede2370b3ab4",
-          "phase": "first",
-          "blockId": "five26:2026-12-15:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q216"
-            },
-            {
-              "id": "Q258"
-            }
-          ],
-          "order": 20181,
-          "originalType": "填空识记",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第15章",
-          "section": "第15章",
-          "rank": 15.026,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [126, 128]",
-          "state": "待学",
-          "catalogNumber": 298,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-15:1"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
           "fiveCourseBlock": true
         },
         {
@@ -20420,209 +18595,6 @@
           "reviewRefs": [],
           "blockId": "five26:2026-12-16:古代文学",
           "ancientBlock": true,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-16:1",
-          "sourceId": "theory26:2026-12-16:1",
-          "course": "文学理论",
-          "type": "课本梳理",
-          "displayType": "课本梳理",
-          "title": "文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
-          "date": "2026-12-16",
-          "plannedDate": "2026-12-16",
-          "chapter": "第16章",
-          "section": "第16章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
-          "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
-          "phase": "first",
-          "blockId": "five26:2026-12-16:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20195,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "童庆炳第五版第16章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-16:2",
-          "sourceId": "theory26:2026-12-16:2",
-          "course": "文学理论",
-          "type": "材料分析题",
-          "displayType": "材料分析题",
-          "title": "结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
-          "date": "2026-12-16",
-          "plannedDate": "2026-12-16",
-          "chapter": "第16章",
-          "section": "第16章",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
-          "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
-          "phase": "first",
-          "blockId": "five26:2026-12-16:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20196,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-16:1"
-          ],
-          "sourceLocation": "童庆炳第五版第16章",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v3:learn:r2-205",
-          "sourceId": "r2-205",
-          "date": "2026-12-16",
-          "plannedDate": "2026-12-16",
-          "course": "文学理论",
-          "type": "简答题",
-          "displayType": "简答题",
-          "title": "如何看待文学批评的思想标准",
-          "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何看待文学批评的思想标准",
-          "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何看待文学批评的思想标准",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第16章",
-          "unit": "T:7be02c95dd51a27",
-          "phase": "first",
-          "blockId": "five26:2026-12-16:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q228"
-            }
-          ],
-          "order": 20197,
-          "originalType": "简答题",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "重点准备",
-          "sourceLocation": "童庆炳第五版第16章",
-          "section": "第16章",
-          "rank": 16.027,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
-          "state": "待学",
-          "catalogNumber": 299,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-16:1",
-            "theory26:2026-12-16:2"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "referenceScore": 10,
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "v4:T:learn:147c8c49578361a",
-          "sourceId": "T:t25",
-          "date": "2026-12-16",
-          "plannedDate": "2026-12-16",
-          "course": "文学理论",
-          "type": "填空识记",
-          "displayType": "填空识记",
-          "title": "美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
-          "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
-          "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "chapter": "第16章",
-          "unit": "T:7be02c95dd51a27",
-          "phase": "first",
-          "blockId": "five26:2026-12-16:文学理论",
-          "reviewRefs": [],
-          "knownReview": false,
-          "scopeVersion": 2,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "evidence": [
-            {
-              "id": "Q259"
-            }
-          ],
-          "order": 20198,
-          "originalType": "填空识记",
-          "role": "",
-          "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
-          "priority": "基础识记",
-          "sourceLocation": "童庆炳第五版第16章",
-          "section": "第16章",
-          "rank": 16.028,
-          "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
-          "state": "待学",
-          "catalogNumber": 300,
-          "reviewQuestionType": null,
-          "reviewProposal": false,
-          "requiredTaskIds": [
-            "theory26:2026-12-16:1"
-          ],
-          "theoryBlock": true,
-          "noAutoReview": false,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-17:1",
-          "sourceId": "theory26:2026-12-17:1",
-          "course": "文学理论",
-          "type": "综合论证题",
-          "displayType": "综合论证题",
-          "title": "结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
-          "date": "2026-12-16",
-          "plannedDate": "2026-12-16",
-          "chapter": "综合训练",
-          "section": "综合训练",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "结合作品完成计时综合论证，反馈后修改；按已存2024年693 Word题要求不少于1000字。\n【本次题目】结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
-          "detail": "结合作品完成计时综合论证，反馈后修改；按已存2024年693 Word题要求不少于1000字。\n【本次题目】结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
-          "phase": "first",
-          "blockId": "five26:2026-12-16:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20199,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "已提供693真题与前序章节",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
           "fiveCourseBlock": true
         },
         {
@@ -21715,105 +19687,6 @@
           "order": 20223,
           "revision": "five-courses-20261208-before18-v1",
           "detail": "结合专业教材梳理本题要点，以具体作家作品或诗句解释主要特点；按题型完成理解、分析和回忆。"
-        },
-        {
-          "id": "theory26:2026-12-18:1",
-          "sourceId": "theory26:2026-12-18:1",
-          "course": "文学理论",
-          "type": "论述题",
-          "displayType": "论述题",
-          "title": "根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
-          "date": "2026-12-17",
-          "plannedDate": "2026-12-17",
-          "chapter": "综合训练",
-          "section": "综合训练",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
-          "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
-          "phase": "first",
-          "blockId": "five26:2026-12-17:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20224,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "已提供693真题与前序章节",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-18:2",
-          "sourceId": "theory26:2026-12-18:2",
-          "course": "文学理论",
-          "type": "论述题",
-          "displayType": "论述题",
-          "title": "从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
-          "date": "2026-12-17",
-          "plannedDate": "2026-12-17",
-          "chapter": "综合训练",
-          "section": "综合训练",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
-          "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
-          "phase": "first",
-          "blockId": "five26:2026-12-17:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20225,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "已提供693真题与前序章节",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
-        },
-        {
-          "id": "theory26:2026-12-18:3",
-          "sourceId": "theory26:2026-12-18:3",
-          "course": "文学理论",
-          "type": "综合检测",
-          "displayType": "综合检测",
-          "title": "第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
-          "date": "2026-12-17",
-          "plannedDate": "2026-12-17",
-          "chapter": "综合训练",
-          "section": "综合训练",
-          "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
-          "scope": "集中检查概念辨认、材料分析和关系论证，统一批改并整理错点。\n【本次题目】第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
-          "detail": "集中检查概念辨认、材料分析和关系论证，统一批改并整理错点。\n【本次题目】第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
-          "phase": "first",
-          "blockId": "five26:2026-12-17:文学理论",
-          "theoryBlock": true,
-          "noAutoReview": true,
-          "reviewIntervals": [
-            1,
-            7
-          ],
-          "order": 20226,
-          "scopeVersion": 1,
-          "revision": "five-courses-20261208-before18-v1",
-          "hideEstimate": true,
-          "reviewProposal": false,
-          "knownReview": false,
-          "requiredTaskIds": [],
-          "sourceLocation": "已提供693真题与前序章节",
-          "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
-          "fiveCourseBlock": true
         },
         {
           "id": "v5:supplement-343",
@@ -46956,29 +44829,29 @@
       "type": "简答题",
       "title": "文学典型、意境与审美意象的区别",
       "unit": "B120",
-      "book": "用户笔记／教材补充；不冒称浙师大同名原题。底本75—81页",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第10章",
       "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本75—81页",
       "tier": "教材主干，非高频原题",
       "priority": "重点",
       "priorityBasis": "教材专章／专节主干，篇幅层级较高",
       "evidence": [],
-      "scope": "先完成三个名解，再比较各自构成、审美特征及作品例证。",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学典型、意境与审美意象的区别",
       "studyRole": "主干准备",
       "family": "B120:审美意象",
       "depth": "完整答案、论证与作品例证",
       "phase": "first",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "estimate": 40,
       "displayType": "简答题",
       "originalDate": "2026-11-24",
       "originalIndex": 51,
       "token": "2026-11-24:first:r2-367",
       "sourceId": "r2-367",
-      "order": 286,
+      "order": 20107,
       "role": "",
-      "detail": "先完成三个名解，再比较各自构成、审美特征及作品例证。",
-      "plannedDate": "2026-12-08",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学典型、意境与审美意象的区别",
+      "plannedDate": "2026-12-12",
       "section": "第10章",
       "rank": 10.019,
       "state": "待学",
@@ -46987,16 +44860,26 @@
       "reviewQuestionType": null,
       "knownReview": false,
       "reviewProposal": false,
-      "revision": "approved-20261118-v2",
-      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "scopeVersion": 2,
       "hideEstimate": true,
       "requiredTaskIds": [
-        "v3:learn:r2-167",
-        "v4:T:learn:65b893b0700cbae",
-        "v4:T:learn:7fb103c1581f2da"
+        "theory26:2026-12-10:1",
+        "theory26:2026-12-10:2"
       ],
       "reviewRefs": [],
-      "blockId": "文学理论:2026-12-08"
+      "blockId": "five26:2026-12-12:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "sourceLocation": "童庆炳第五版第10章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-125",
@@ -178429,35 +176312,35 @@
     {
       "id": "v3:learn:r2-366",
       "sourceId": "r2-366",
-      "date": "2026-11-24",
-      "plannedDate": "2026-11-24",
+      "date": "2026-12-08",
+      "plannedDate": "2026-12-08",
       "course": "文学理论",
       "type": "简答题",
       "displayType": "简答题",
       "title": "文学创造的主客体关系",
-      "scope": "主客体各一句，关系列两到三个点，使用一个底本例子；只做后续创造过程的前置框架。顺带核对作家的生产者角色。",
-      "detail": "主客体各一句，关系列两到三个点，使用一个底本例子；只做后续创造过程的前置框架。顺带核对作家的生产者角色。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [37, 43]",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学创造的主客体关系",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学创造的主客体关系",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第6章",
       "unit": "T:d45bf999eaa5de6",
       "phase": "first",
-      "blockId": "文学理论:2026-11-24",
+      "blockId": "five26:2026-12-08:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q256"
         }
       ],
-      "order": 272,
+      "order": 20008,
       "originalType": "简答题",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "框架准备",
-      "sourceLocation": "PDF文件第37—43页",
+      "sourceLocation": "童庆炳第五版第6章",
       "section": "第6章",
       "rank": 6.007,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [37, 43]",
@@ -178465,28 +176348,40 @@
       "catalogNumber": 273,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-06:1",
+        "theory26:2026-12-06:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-100",
       "sourceId": "r2-100",
-      "date": "2026-11-24",
-      "plannedDate": "2026-11-24",
+      "date": "2026-12-09",
+      "plannedDate": "2026-12-09",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "艺术发现",
-      "scope": "定义、特点和一个底本例子；核对发生阶段中材料储备、艺术发现、创作动机的联系。",
-      "detail": "定义、特点和一个底本例子；核对发生阶段中材料储备、艺术发现、创作动机的联系。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [46, 48]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术发现",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术发现",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第7章",
       "unit": "T:8fd3f0dbb0599fd",
       "phase": "first",
-      "blockId": "文学理论:2026-11-24",
+      "blockId": "five26:2026-12-09:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
@@ -178496,12 +176391,12 @@
           "id": "Q302"
         }
       ],
-      "order": 274,
+      "order": 20033,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释、填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第46—48页",
+      "sourceLocation": "童庆炳第五版第7章",
       "section": "第7章",
       "rank": 7.008,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [46, 48]",
@@ -178509,7 +176404,19 @@
       "catalogNumber": 275,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-07:1",
+        "theory26:2026-12-07:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:20e631bf35a81d9",
@@ -178593,35 +176500,35 @@
     {
       "id": "v3:learn:r2-106",
       "sourceId": "r2-106",
-      "date": "2026-11-28",
-      "plannedDate": "2026-11-28",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
       "course": "文学理论",
       "type": "简答题",
       "displayType": "简答题",
       "title": "艺术真实的主要特征",
-      "scope": "准确区分生活真实、科学真实与艺术真实；按底本要点组织一份完整简答并联系例子。",
-      "detail": "准确区分生活真实、科学真实与艺术真实；按底本要点组织一份完整简答并联系例子。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [56, 59]",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】艺术真实的主要特征",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】艺术真实的主要特征",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第8章",
       "unit": "T:b3774103d6acdb8",
       "phase": "first",
-      "blockId": "文学理论:2026-11-28",
+      "blockId": "five26:2026-12-10:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q365"
         }
       ],
-      "order": 276,
+      "order": 20060,
       "originalType": "简答题",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "重点准备",
-      "sourceLocation": "PDF文件第56—59页",
+      "sourceLocation": "童庆炳第五版第8章",
       "section": "第8章",
       "rank": 8.01,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [56, 59]",
@@ -178629,40 +176536,52 @@
       "catalogNumber": 277,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-08:1",
+        "theory26:2026-12-08:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-101",
       "sourceId": "r2-101",
-      "date": "2026-11-28",
-      "plannedDate": "2026-11-28",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "艺术概括",
-      "scope": "定义、个别与一般的关系、一个底本例子。与文学典型有联系，但本次不抢做第十章综合比较。",
-      "detail": "定义、个别与一般的关系、一个底本例子。与文学典型有联系，但本次不抢做第十章综合比较。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [57, 58]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术概括",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术概括",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第8章",
       "unit": "T:b3774103d6acdb8",
       "phase": "first",
-      "blockId": "文学理论:2026-11-28",
+      "blockId": "five26:2026-12-10:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q267"
         }
       ],
-      "order": 277,
+      "order": 20058,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第57—58页",
+      "sourceLocation": "童庆炳第五版第8章",
       "section": "第8章",
       "rank": 8.011,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [57, 58]",
@@ -178670,40 +176589,52 @@
       "catalogNumber": 278,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-08:1",
+        "theory26:2026-12-08:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-105",
       "sourceId": "r2-105",
-      "date": "2026-11-28",
-      "plannedDate": "2026-11-28",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "诗意的裁判",
-      "scope": "定义、善的价值判断与艺术表达的关系、一例；不能只写道德口号。",
-      "detail": "定义、善的价值判断与艺术表达的关系、一例；不能只写道德口号。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [58, 60]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】诗意的裁判",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】诗意的裁判",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第8章",
       "unit": "T:b3774103d6acdb8",
       "phase": "first",
-      "blockId": "文学理论:2026-11-28",
+      "blockId": "five26:2026-12-10:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q360"
         }
       ],
-      "order": 278,
+      "order": 20059,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第58—60页",
+      "sourceLocation": "童庆炳第五版第8章",
       "section": "第8章",
       "rank": 8.012,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [58, 60]",
@@ -178711,7 +176642,19 @@
       "catalogNumber": 279,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-08:1",
+        "theory26:2026-12-08:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:recall:5f20fd8586e8dc1",
@@ -178791,35 +176734,35 @@
     {
       "id": "v3:learn:r2-166",
       "sourceId": "r2-166",
-      "date": "2026-12-03",
-      "plannedDate": "2026-12-03",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
       "course": "文学理论",
       "type": "简答题",
       "displayType": "简答题",
       "title": "如何科学理解“有意味的形式”",
-      "scope": "先说明贝尔命题，再谈形式的审美价值及其与内容、情感的关系，联系底本/教材例子。不能把底本一句定义当作完整简答。",
-      "detail": "先说明贝尔命题，再谈形式的审美价值及其与内容、情感的关系，联系底本/教材例子。不能把底本一句定义当作完整简答。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [61, 61]",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何科学理解“有意味的形式”",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何科学理解“有意味的形式”",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第8章",
       "unit": "T:b3774103d6acdb8",
       "phase": "first",
-      "blockId": "文学理论:2026-12-03",
+      "blockId": "five26:2026-12-10:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q318"
         }
       ],
-      "order": 279,
+      "order": 20061,
       "originalType": "简答题",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "重点准备",
-      "sourceLocation": "PDF文件第61—61页",
+      "sourceLocation": "童庆炳第五版第8章",
       "section": "第8章",
       "rank": 8.013,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [61, 61]",
@@ -178827,28 +176770,40 @@
       "catalogNumber": 280,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-08:1",
+        "theory26:2026-12-08:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-108",
       "sourceId": "r2-108",
-      "date": "2026-12-03",
-      "plannedDate": "2026-12-03",
+      "date": "2026-12-11",
+      "plannedDate": "2026-12-11",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "剧本",
-      "scope": "定义、文学与舞台的双重要求、基本特征；顺带口述底本列出的五种基本体裁名称，不增为五道论述。",
-      "detail": "定义、文学与舞台的双重要求、基本特征；顺带口述底本列出的五种基本体裁名称，不增为五道论述。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [65, 68]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】剧本",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】剧本",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第9章",
       "unit": "T:97905f46927e35e",
       "phase": "first",
-      "blockId": "文学理论:2026-12-03",
+      "blockId": "five26:2026-12-11:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
@@ -178858,12 +176813,12 @@
           "id": "Q313"
         }
       ],
-      "order": 281,
+      "order": 20083,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题、名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第65—68页",
+      "sourceLocation": "童庆炳第五版第9章",
       "section": "第9章",
       "rank": 9.014,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [65, 68]",
@@ -178871,7 +176826,19 @@
       "catalogNumber": 282,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-09:1",
+        "theory26:2026-12-09:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:recall:92d9875cde8f8f2",
@@ -178955,35 +176922,35 @@
     {
       "id": "v3:learn:r2-167",
       "sourceId": "r2-167",
-      "date": "2026-12-03",
-      "plannedDate": "2026-12-03",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "文学典型",
-      "scope": "定义、特征性与艺术魅力，并用一个已熟人物解释；保留向简答展开的几个要点，不另写重复长答案。",
-      "detail": "定义、特征性与艺术魅力，并用一个已熟人物解释；保留向简答展开的几个要点，不另写重复长答案。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [75, 77]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学典型",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学典型",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第10章",
       "unit": "T:1c9cb185e816ef4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-03",
+      "blockId": "five26:2026-12-12:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q361"
         }
       ],
-      "order": 283,
+      "order": 20104,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第75—77页",
+      "sourceLocation": "童庆炳第五版第10章",
       "section": "第10章",
       "rank": 10.016,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [75, 77]",
@@ -178991,36 +176958,48 @@
       "catalogNumber": 284,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-10:1",
+        "theory26:2026-12-10:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:65b893b0700cbae",
       "sourceId": "T:t14",
-      "date": "2026-12-03",
-      "plannedDate": "2026-12-03",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "意境",
-      "scope": "定义、情景交融等核心特征及一个底本诗例，能与典型区分。",
-      "detail": "定义、情景交融等核心特征及一个底本诗例，能与典型区分。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [78, 79]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】意境",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】意境",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第10章",
       "unit": "T:1c9cb185e816ef4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-03",
+      "blockId": "five26:2026-12-12:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [],
-      "order": 284,
+      "order": 20105,
       "originalType": "名词解释",
       "role": "",
       "basis": "底本与所给教材的配套设问，不冒称浙师大原题",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第78—79页",
+      "sourceLocation": "童庆炳第五版第10章",
       "section": "第10章",
       "rank": 10.017,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [78, 79]",
@@ -179028,40 +177007,52 @@
       "catalogNumber": 285,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-10:1",
+        "theory26:2026-12-10:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:7fb103c1581f2da",
       "sourceId": "T:t15",
-      "date": "2026-12-08",
-      "plannedDate": "2026-12-08",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "审美意象",
-      "scope": "定义、基本特征，核对形象特征的填空点；与日常广义“意象”区别，不背全部细类。",
-      "detail": "定义、基本特征，核对形象特征的填空点；与日常广义“意象”区别，不背全部细类。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [80, 81]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】审美意象",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】审美意象",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第10章",
       "unit": "T:1c9cb185e816ef4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-08",
+      "blockId": "five26:2026-12-12:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q217"
         }
       ],
-      "order": 285,
+      "order": 20106,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第80—81页",
+      "sourceLocation": "童庆炳第五版第10章",
       "section": "第10章",
       "rank": 10.018,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [80, 81]",
@@ -179069,7 +177060,19 @@
       "catalogNumber": 286,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-10:1",
+        "theory26:2026-12-10:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:recall:44e90c3756d8d82",
@@ -179184,23 +177187,23 @@
     {
       "id": "v3:learn:r2-168",
       "sourceId": "r2-168",
-      "date": "2026-12-08",
-      "plannedDate": "2026-12-08",
+      "date": "2026-12-13",
+      "plannedDate": "2026-12-13",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "叙事",
-      "scope": "定义、叙述内容/话语/动作的关系；补情节组织逻辑这一条基础对应，不将整个叙事章塞入名解。",
-      "detail": "定义、叙述内容/话语/动作的关系；补情节组织逻辑这一条基础对应，不将整个叙事章塞入名解。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [85, 89]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】叙事",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】叙事",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第11章",
       "unit": "T:524881bcbb823ae",
       "phase": "first",
-      "blockId": "文学理论:2026-12-08",
+      "blockId": "five26:2026-12-13:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
@@ -179210,12 +177213,12 @@
           "id": "Q352"
         }
       ],
-      "order": 288,
+      "order": 20128,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释、填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第85—89页",
+      "sourceLocation": "童庆炳第五版第11章",
       "section": "第11章",
       "rank": 11.019,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [85, 89]",
@@ -179223,40 +177226,52 @@
       "catalogNumber": 289,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-11:1",
+        "theory26:2026-12-11:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:0db722a52bc977d",
       "sourceId": "T:t17",
-      "date": "2026-12-08",
-      "plannedDate": "2026-12-08",
+      "date": "2026-12-13",
+      "plannedDate": "2026-12-13",
       "course": "文学理论",
       "type": "填空识记",
       "displayType": "填空识记",
-      "title": "零聚焦、内聚焦与外聚焦",
-      "scope": "核对三类视角名称，每类识别一个底本简例；不另抄三套理论史。",
-      "detail": "核对三类视角名称，每类识别一个底本简例；不另抄三套理论史。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [88, 89]",
+      "title": "零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
+      "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
+      "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】零聚焦、内聚焦、外聚焦及情节组织的因果逻辑",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第11章",
       "unit": "T:524881bcbb823ae",
       "phase": "first",
-      "blockId": "文学理论:2026-12-08",
+      "blockId": "five26:2026-12-13:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q303"
         }
       ],
-      "order": 289,
+      "order": 20129,
       "originalType": "填空识记",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第88—89页",
+      "sourceLocation": "童庆炳第五版第11章",
       "section": "第11章",
       "rank": 11.02,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [88, 89]",
@@ -179264,40 +177279,50 @@
       "catalogNumber": 290,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-11:1"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-198",
       "sourceId": "r2-198",
-      "date": "2026-12-11",
-      "plannedDate": "2026-12-11",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "文学风格",
-      "scope": "定义、内在根据与外部表现，联系一个熟悉作家；风格类型长表暂缓。",
-      "detail": "定义、内在根据与外部表现，联系一个熟悉作家；风格类型长表暂缓。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 103]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学风格",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】文学风格",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第13章",
       "unit": "T:577e966b14a6b5c",
       "phase": "first",
-      "blockId": "文学理论:2026-12-11",
+      "blockId": "five26:2026-12-14:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q268"
         }
       ],
-      "order": 292,
+      "order": 20157,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第99—103页",
+      "sourceLocation": "童庆炳第五版第13章",
       "section": "第13章",
       "rank": 13.021,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 103]",
@@ -179305,40 +177330,52 @@
       "catalogNumber": 293,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-13:1",
+        "theory26:2026-12-13:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v3:learn:r2-103",
       "sourceId": "r2-103",
-      "date": "2026-12-11",
-      "plannedDate": "2026-12-11",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "创作个性",
-      "scope": "定义、与日常个性的区别及与风格的关系，共用上一题作家例子。",
-      "detail": "定义、与日常个性的区别及与风格的关系，共用上一题作家例子。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 100]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】创作个性",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】创作个性",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第13章",
       "unit": "T:577e966b14a6b5c",
       "phase": "first",
-      "blockId": "文学理论:2026-12-11",
+      "blockId": "five26:2026-12-14:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q314"
         }
       ],
-      "order": 293,
+      "order": 20158,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：名词解释。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第99—100页",
+      "sourceLocation": "童庆炳第五版第13章",
       "section": "第13章",
       "rank": 13.022,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [99, 100]",
@@ -179346,7 +177383,19 @@
       "catalogNumber": 294,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-13:1",
+        "theory26:2026-12-13:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:recall:341c75d0f66a895",
@@ -179430,23 +177479,23 @@
     {
       "id": "v3:learn:r2-200",
       "sourceId": "r2-200",
-      "date": "2026-12-11",
-      "plannedDate": "2026-12-11",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
       "course": "文学理论",
       "type": "简答题",
       "displayType": "简答题",
       "title": "文学消费制约文学生产的主要方面",
-      "scope": "按底本分点说明文学消费的制约作用，各配可解释的例子；先核消费的二重性，再答制约关系。",
-      "detail": "按底本分点说明文学消费的制约作用，各配可解释的例子；先核消费的二重性，再答制约关系。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [108, 111]",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学消费制约文学生产的主要方面",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】文学消费制约文学生产的主要方面",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第14章",
       "unit": "T:e677425ddca224b",
       "phase": "first",
-      "blockId": "文学理论:2026-12-11",
+      "blockId": "five26:2026-12-15:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
@@ -179456,12 +177505,12 @@
           "id": "Q272"
         }
       ],
-      "order": 294,
+      "order": 20176,
       "originalType": "简答题",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题、简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "重点准备",
-      "sourceLocation": "PDF文件第108—111页",
+      "sourceLocation": "童庆炳第五版第14章",
       "section": "第14章",
       "rank": 14.023,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [108, 111]",
@@ -179469,40 +177518,52 @@
       "catalogNumber": 295,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-14:1",
+        "theory26:2026-12-14:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:67eb4ff7d286bde",
       "sourceId": "T:t21",
-      "date": "2026-12-11",
-      "plannedDate": "2026-12-11",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "期待视野",
-      "scope": "定义、形成原因及文体/形象/意蕴期待的区别；用一个熟悉阅读经验举例。",
-      "detail": "定义、形成原因及文体/形象/意蕴期待的区别；用一个熟悉阅读经验举例。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [120, 123]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】期待视野",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】期待视野",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第15章",
       "unit": "T:1d1ede2370b3ab4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-11",
+      "blockId": "five26:2026-12-15:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q349"
         }
       ],
-      "order": 295,
+      "order": 20179,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第120—123页",
+      "sourceLocation": "童庆炳第五版第15章",
       "section": "第15章",
       "rank": 15.024,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [120, 123]",
@@ -179510,40 +177571,52 @@
       "catalogNumber": 296,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-15:1",
+        "theory26:2026-12-15:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:4fb6c1f23df290f",
       "sourceId": "T:t22",
-      "date": "2026-12-11",
-      "plannedDate": "2026-12-11",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
       "course": "文学理论",
       "type": "名词解释",
       "displayType": "名词解释",
       "title": "召唤结构",
-      "scope": "按底本伊瑟尔部分理解文本空白与读者填补，准备概念和一例；不要与英加登术语机械等同。",
-      "detail": "按底本伊瑟尔部分理解文本空白与读者填补，准备概念和一例；不要与英加登术语机械等同。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [122, 123]",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】召唤结构",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】召唤结构",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第15章",
       "unit": "T:1d1ede2370b3ab4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-11",
+      "blockId": "five26:2026-12-15:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q304"
         }
       ],
-      "order": 296,
+      "order": 20180,
       "originalType": "名词解释",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第122—123页",
+      "sourceLocation": "童庆炳第五版第15章",
       "section": "第15章",
       "rank": 15.025,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [122, 123]",
@@ -179551,28 +177624,40 @@
       "catalogNumber": 297,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-15:1",
+        "theory26:2026-12-15:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:4d5ba75186ffae1",
       "sourceId": "T:t23",
-      "date": "2026-12-16",
-      "plannedDate": "2026-12-16",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
       "course": "文学理论",
       "type": "填空识记",
       "displayType": "填空识记",
-      "title": "共鸣、净化、领悟与余味",
-      "scope": "理清底本接受高潮的几个环节及余味影响；Q216原题不完整，暂不推断唯一缺项答案。",
-      "detail": "理清底本接受高潮的几个环节及余味影响；Q216原题不完整，暂不推断唯一缺项答案。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [126, 128]",
+      "title": "文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
+      "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
+      "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文体期待、形象期待、意蕴期待；共鸣、净化、领悟与余味",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第15章",
       "unit": "T:1d1ede2370b3ab4",
       "phase": "first",
-      "blockId": "文学理论:2026-12-16",
+      "blockId": "five26:2026-12-15:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
@@ -179582,12 +177667,12 @@
           "id": "Q258"
         }
       ],
-      "order": 297,
+      "order": 20181,
       "originalType": "填空识记",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第126—128页",
+      "sourceLocation": "童庆炳第五版第15章",
       "section": "第15章",
       "rank": 15.026,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [126, 128]",
@@ -179595,7 +177680,17 @@
       "catalogNumber": 298,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-15:1"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:recall:9ddd43e56cd30e8",
@@ -179685,29 +177780,29 @@
       "type": "简答题",
       "displayType": "简答题",
       "title": "如何看待文学批评的思想标准",
-      "scope": "阐释思想标准的含义、考察维度及与艺术标准的关系；结合作品，避免用政治标签替代文学分析。",
-      "detail": "阐释思想标准的含义、考察维度及与艺术标准的关系；结合作品，避免用政治标签替代文学分析。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何看待文学批评的思想标准",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】如何看待文学批评的思想标准",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第16章",
       "unit": "T:7be02c95dd51a27",
       "phase": "first",
-      "blockId": "文学理论:2026-12-16",
+      "blockId": "five26:2026-12-16:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q228"
         }
       ],
-      "order": 298,
+      "order": 20197,
       "originalType": "简答题",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：简答题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "重点准备",
-      "sourceLocation": "PDF文件第131—133页",
+      "sourceLocation": "童庆炳第五版第16章",
       "section": "第16章",
       "rank": 16.027,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
@@ -179715,7 +177810,19 @@
       "catalogNumber": 299,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-16:1",
+        "theory26:2026-12-16:2"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:147c8c49578361a",
@@ -179725,30 +177832,30 @@
       "course": "文学理论",
       "type": "填空识记",
       "displayType": "填空识记",
-      "title": "美学观点与史学观点的批评标准",
-      "scope": "核对提出者、两种观点各自的基本指向，作为上一题的背景，不增一篇新论述。",
-      "detail": "核对提出者、两种观点各自的基本指向，作为上一题的背景，不增一篇新论述。",
-      "book": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
+      "title": "美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
+      "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
+      "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】美学观点与史学观点的提出者；传统与现代批评模式的基本对应",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第16章",
       "unit": "T:7be02c95dd51a27",
       "phase": "first",
-      "blockId": "文学理论:2026-12-16",
+      "blockId": "five26:2026-12-16:文学理论",
       "reviewRefs": [],
       "knownReview": false,
-      "scopeVersion": 1,
-      "revision": "approved-20261118-v2",
+      "scopeVersion": 2,
+      "revision": "five-courses-20261208-before18-v1",
       "hideEstimate": true,
       "evidence": [
         {
           "id": "Q259"
         }
       ],
-      "order": 299,
+      "order": 20198,
       "originalType": "填空识记",
       "role": "",
       "basis": "真题直接涉及；以对应记录题型为依据；原始记录题型：填空题。当前任务若扩为简答或名解，是准备层级调整，不代表原卷按此题型考过。",
       "priority": "基础识记",
-      "sourceLocation": "PDF文件第131—133页",
+      "sourceLocation": "童庆炳第五版第16章",
       "section": "第16章",
       "rank": 16.028,
       "source": "C:\\Users\\hyun0\\Documents\\ChatGPT\\现当代考研\\资料库\\舍予葵笔记底本\\舍予葵-文学理论  新版.pdf PDF页 [131, 133]",
@@ -179756,7 +177863,17 @@
       "catalogNumber": 300,
       "reviewQuestionType": null,
       "reviewProposal": false,
-      "requiredTaskIds": []
+      "requiredTaskIds": [
+        "theory26:2026-12-16:1"
+      ],
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v4:T:learn:d0798fccbda139e",
@@ -188892,31 +187009,45 @@
       "title": "艺术构思",
       "section": "第7章",
       "rank": 7.0075,
-      "scope": "概念、方式和形成过程；与艺术发现、物化区分。",
+      "scope": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术构思",
       "evidence": [],
       "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本48—51页",
       "state": "待学",
       "originalType": "名词解释",
       "catalogNumber": 274,
-      "plannedDate": "2026-11-24",
+      "plannedDate": "2026-12-09",
       "sourceId": "catalog:supplement-328",
       "displayType": "名词解释",
       "reviewQuestionType": null,
       "phase": "first",
       "knownReview": false,
       "reviewProposal": false,
-      "revision": "approved-20261118-v2",
-      "order": 273,
-      "scopeVersion": 1,
-      "book": "用户笔记／教材补充；不冒称浙师大同名原题。底本48—51页",
+      "revision": "five-courses-20261208-before18-v1",
+      "order": 20034,
+      "scopeVersion": 2,
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第7章",
-      "detail": "概念、方式和形成过程；与艺术发现、物化区分。",
+      "detail": "在章节与例证理解后整理定义、核心特点和必要例子。按693历史5分题型作备考参考。\n【本次题目】艺术构思",
       "hideEstimate": true,
       "unit": "catalog:supplement-328",
-      "requiredTaskIds": [],
+      "requiredTaskIds": [
+        "theory26:2026-12-07:1",
+        "theory26:2026-12-07:2"
+      ],
       "reviewRefs": [],
-      "date": "2026-11-24",
-      "blockId": "文学理论:2026-11-24"
+      "date": "2026-12-09",
+      "blockId": "five26:2026-12-09:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "sourceLocation": "童庆炳第五版第7章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "referenceScore": 5,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v5:supplement-329",
@@ -188925,31 +187056,45 @@
       "title": "现实型、理想型与象征型文学的区别",
       "section": "第9章",
       "rank": 9,
-      "scope": "三类各有特点和作品例证；不能只背剧本定义。",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】现实型、理想型与象征型文学的区别",
       "evidence": [],
       "source": "用户笔记／教材补充；不冒称浙师大同名原题。底本64—65页",
       "state": "待学",
       "originalType": "简答题",
       "catalogNumber": 281,
-      "plannedDate": "2026-12-03",
+      "plannedDate": "2026-12-11",
       "sourceId": "catalog:supplement-329",
       "displayType": "简答题",
       "reviewQuestionType": null,
       "phase": "first",
       "knownReview": false,
       "reviewProposal": false,
-      "revision": "approved-20261118-v2",
-      "order": 280,
-      "scopeVersion": 1,
-      "book": "用户笔记／教材补充；不冒称浙师大同名原题。底本64—65页",
+      "revision": "five-courses-20261208-before18-v1",
+      "order": 20082,
+      "scopeVersion": 2,
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
       "chapter": "第9章",
-      "detail": "三类各有特点和作品例证；不能只背剧本定义。",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】现实型、理想型与象征型文学的区别",
       "hideEstimate": true,
       "unit": "catalog:supplement-329",
-      "requiredTaskIds": [],
+      "requiredTaskIds": [
+        "theory26:2026-12-09:1",
+        "theory26:2026-12-09:2"
+      ],
       "reviewRefs": [],
-      "date": "2026-12-03",
-      "blockId": "文学理论:2026-12-03"
+      "date": "2026-12-11",
+      "blockId": "five26:2026-12-11:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "sourceLocation": "童庆炳第五版第9章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
     },
     {
       "id": "v5:supplement-331",
@@ -194315,6 +192460,1094 @@
       "reviewRefs": [],
       "date": "2026-12-09",
       "blockId": "现当代文学:known"
+    },
+    {
+      "id": "theory26:2026-12-06:1",
+      "sourceId": "theory26:2026-12-06:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
+      "date": "2026-12-08",
+      "plannedDate": "2026-12-08",
+      "chapter": "第6章",
+      "section": "第6章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造作为特殊的精神生产：精神生产与物质生产、文学创造的特殊性、主体客体及其关系",
+      "phase": "first",
+      "blockId": "five26:2026-12-08:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20006,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第6章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-06:2",
+      "sourceId": "theory26:2026-12-06:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
+      "date": "2026-12-08",
+      "plannedDate": "2026-12-08",
+      "chapter": "第6章",
+      "section": "第6章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》中祥林嫂的形象，分析作家对生活材料的选择、加工和表现",
+      "phase": "first",
+      "blockId": "five26:2026-12-08:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20007,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-06:1"
+      ],
+      "sourceLocation": "童庆炳第五版第6章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-06:4",
+      "sourceId": "theory26:2026-12-06:4",
+      "course": "文学理论",
+      "type": "填空识记",
+      "displayType": "填空识记",
+      "title": "文学创造主体作家作为生产者的角色",
+      "date": "2026-12-08",
+      "plannedDate": "2026-12-08",
+      "chapter": "第6章",
+      "section": "第6章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文学创造主体作家作为生产者的角色",
+      "detail": "在章节框架中核对题目所列名称、关系与对应。\n【本次题目】文学创造主体作家作为生产者的角色",
+      "phase": "first",
+      "blockId": "five26:2026-12-08:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20009,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-06:1"
+      ],
+      "sourceLocation": "童庆炳第五版第6章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-07:1",
+      "sourceId": "theory26:2026-12-07:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
+      "date": "2026-12-09",
+      "plannedDate": "2026-12-09",
+      "chapter": "第7章",
+      "section": "第7章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的发生、构思与物化：材料储备、艺术发现、创作动机、构思机制与方式、语词提炼、即兴与推敲",
+      "phase": "first",
+      "blockId": "five26:2026-12-09:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20031,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第7章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-07:2",
+      "sourceId": "theory26:2026-12-07:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
+      "date": "2026-12-09",
+      "plannedDate": "2026-12-09",
+      "chapter": "第7章",
+      "section": "第7章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据创作谈和作品片段，辨认艺术发现、创作动机、构思与物化，并说明依据",
+      "phase": "first",
+      "blockId": "five26:2026-12-09:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20032,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-07:1"
+      ],
+      "sourceLocation": "童庆炳第五版第7章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-07:5",
+      "sourceId": "theory26:2026-12-07:5",
+      "course": "文学理论",
+      "type": "论述题",
+      "displayType": "论述题",
+      "title": "结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
+      "date": "2026-12-09",
+      "plannedDate": "2026-12-09",
+      "chapter": "第7章",
+      "section": "第7章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
+      "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品论文学创造的物化过程（先列论证提纲，配具体作品证据）",
+      "phase": "first",
+      "blockId": "five26:2026-12-09:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20035,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-07:1"
+      ],
+      "sourceLocation": "童庆炳第五版第7章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-08:1",
+      "sourceId": "theory26:2026-12-08:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
+      "chapter": "第8章",
+      "section": "第8章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学创造的求真、向善与审美：艺术真实、艺术概括、诗意的裁判、人文关怀、历史理性与文学形式",
+      "phase": "first",
+      "blockId": "five26:2026-12-10:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20056,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第8章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-08:2",
+      "sourceId": "theory26:2026-12-08:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
+      "date": "2026-12-10",
+      "plannedDate": "2026-12-10",
+      "chapter": "第8章",
+      "section": "第8章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《阿Q正传》或《祝福》，分析艺术真实、价值判断与艺术形式怎样统一",
+      "phase": "first",
+      "blockId": "five26:2026-12-10:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20057,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-08:1"
+      ],
+      "sourceLocation": "童庆炳第五版第8章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-09:1",
+      "sourceId": "theory26:2026-12-09:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
+      "date": "2026-12-11",
+      "plannedDate": "2026-12-11",
+      "chapter": "第9章",
+      "section": "第9章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】现实型、理想型、象征型文学与诗歌、小说、剧本、散文、报告文学：分类依据与主要特点",
+      "phase": "first",
+      "blockId": "five26:2026-12-11:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20080,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第9章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-09:2",
+      "sourceId": "theory26:2026-12-09:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
+      "date": "2026-12-11",
+      "plannedDate": "2026-12-11",
+      "chapter": "第9章",
+      "section": "第9章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雷雨》及一则诗歌或小说片段，辨认文学类型与体裁，并说明依据",
+      "phase": "first",
+      "blockId": "five26:2026-12-11:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20081,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-09:1"
+      ],
+      "sourceLocation": "童庆炳第五版第9章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-10:1",
+      "sourceId": "theory26:2026-12-10:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
+      "chapter": "第10章",
+      "section": "第10章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学言语、文学形象、文学意蕴的层次关系，以及典型、意境、审美意象的构成与特征",
+      "phase": "first",
+      "blockId": "five26:2026-12-12:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20102,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第10章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-10:2",
+      "sourceId": "theory26:2026-12-10:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《祝福》片段，分析文学文本的三个层次及其联系",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
+      "chapter": "第10章",
+      "section": "第10章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》片段，分析文学文本的三个层次及其联系",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》片段，分析文学文本的三个层次及其联系",
+      "phase": "first",
+      "blockId": "five26:2026-12-12:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20103,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-10:1"
+      ],
+      "sourceLocation": "童庆炳第五版第10章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-10:7",
+      "sourceId": "theory26:2026-12-10:7",
+      "course": "文学理论",
+      "type": "论述题",
+      "displayType": "论述题",
+      "title": "结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
+      "date": "2026-12-12",
+      "plannedDate": "2026-12-12",
+      "chapter": "第10章",
+      "section": "第10章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
+      "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明艺术概括、文学形象与文学意蕴的关系（列论证提纲）",
+      "phase": "first",
+      "blockId": "five26:2026-12-12:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20108,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-10:1"
+      ],
+      "sourceLocation": "童庆炳第五版第10章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-11:1",
+      "sourceId": "theory26:2026-12-11:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
+      "date": "2026-12-13",
+      "plannedDate": "2026-12-13",
+      "chapter": "第11章",
+      "section": "第11章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】叙述内容、叙述话语与叙述动作：故事、结构、行动、时间、视角、叙述者与接受者",
+      "phase": "first",
+      "blockId": "five26:2026-12-13:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20126,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第11章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-11:2",
+      "sourceId": "theory26:2026-12-11:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
+      "date": "2026-12-13",
+      "plannedDate": "2026-12-13",
+      "chapter": "第11章",
+      "section": "第11章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，分析叙述次序、视角和叙述者怎样影响信息呈现、人物塑造及阅读效果",
+      "phase": "first",
+      "blockId": "five26:2026-12-13:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20127,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-11:1"
+      ],
+      "sourceLocation": "童庆炳第五版第11章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-12:1",
+      "sourceId": "theory26:2026-12-12:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第12章",
+      "section": "第12章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】抒情内容与抒情话语：现实、自我与社会、宣泄、结构、修辞及抒情角色",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20152,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第12章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-12:2",
+      "sourceId": "theory26:2026-12-12:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第12章",
+      "section": "第12章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《雨巷》，分析声音节奏、景物意象、修辞与情感的关系；再换一首短诗独立分析",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20153,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-12:1"
+      ],
+      "sourceLocation": "童庆炳第五版第12章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-12:3",
+      "sourceId": "theory26:2026-12-12:3",
+      "course": "文学理论",
+      "type": "简答题",
+      "displayType": "简答题",
+      "title": "抒情内容与抒情话语的关系（配诗歌例证）",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第12章",
+      "section": "第12章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】抒情内容与抒情话语的关系（配诗歌例证）",
+      "detail": "先讲通概念和关系，再组织论点、必要解释与作品例证。按693历史10分题型作备考参考。\n【本次题目】抒情内容与抒情话语的关系（配诗歌例证）",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20154,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-12:1",
+        "theory26:2026-12-12:2"
+      ],
+      "sourceLocation": "童庆炳第五版第12章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "referenceScore": 10,
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-13:1",
+      "sourceId": "theory26:2026-12-13:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第13章",
+      "section": "第13章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学风格与创作个性、主体对象、言语文体及时代、民族、地域、流派的关系",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20155,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第13章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-13:2",
+      "sourceId": "theory26:2026-12-13:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第13章",
+      "section": "第13章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较《祝福》《孔乙己》的片段，从语言、形象和叙述方式说明鲁迅的文学风格",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20156,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-13:1"
+      ],
+      "sourceLocation": "童庆炳第五版第13章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-13:5",
+      "sourceId": "theory26:2026-12-13:5",
+      "course": "文学理论",
+      "type": "论述题",
+      "displayType": "论述题",
+      "title": "结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
+      "date": "2026-12-14",
+      "plannedDate": "2026-12-14",
+      "chapter": "第13章",
+      "section": "第13章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
+      "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】结合作品说明创作个性、语言表达与文学风格的关系（写一个论证主体段）",
+      "phase": "first",
+      "blockId": "five26:2026-12-14:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20159,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-13:1"
+      ],
+      "sourceLocation": "童庆炳第五版第13章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-14:1",
+      "sourceId": "theory26:2026-12-14:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
+      "chapter": "第14章",
+      "section": "第14章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学生产、传播、消费与接受：消费二重性、消费与接受的联系及接受的文化属性",
+      "phase": "first",
+      "blockId": "five26:2026-12-15:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20174,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第14章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-14:2",
+      "sourceId": "theory26:2026-12-14:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
+      "chapter": "第14章",
+      "section": "第14章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】根据作品出版与读者反馈材料，分析文学消费的二重性及其对文学生产的制约",
+      "phase": "first",
+      "blockId": "five26:2026-12-15:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20175,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-14:1"
+      ],
+      "sourceLocation": "童庆炳第五版第14章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-15:1",
+      "sourceId": "theory26:2026-12-15:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
+      "chapter": "第15章",
+      "section": "第15章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学接受的发生、发展与高潮：期待、动机、心境、隐含读者、文本空白、理解误解及接受效果",
+      "phase": "first",
+      "blockId": "five26:2026-12-15:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20177,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第15章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-15:2",
+      "sourceId": "theory26:2026-12-15:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
+      "date": "2026-12-15",
+      "plannedDate": "2026-12-15",
+      "chapter": "第15章",
+      "section": "第15章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】比较两位读者对《雨巷》同一片段的理解，分析期待视野、文本空白与意义生成",
+      "phase": "first",
+      "blockId": "five26:2026-12-15:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20178,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-15:1"
+      ],
+      "sourceLocation": "童庆炳第五版第15章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-16:1",
+      "sourceId": "theory26:2026-12-16:1",
+      "course": "文学理论",
+      "type": "课本梳理",
+      "displayType": "课本梳理",
+      "title": "文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
+      "date": "2026-12-16",
+      "plannedDate": "2026-12-16",
+      "chapter": "第16章",
+      "section": "第16章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
+      "detail": "先讲清章节结构、概念含义与相互联系，结合一个已学作品案例解释。\n【本次题目】文学批评的性质、价值取向、思想与艺术标准、美学与史学观点、批评模式及批评实践",
+      "phase": "first",
+      "blockId": "five26:2026-12-16:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20195,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "童庆炳第五版第16章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-16:2",
+      "sourceId": "theory26:2026-12-16:2",
+      "course": "文学理论",
+      "type": "材料分析题",
+      "displayType": "材料分析题",
+      "title": "结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
+      "date": "2026-12-16",
+      "plannedDate": "2026-12-16",
+      "chapter": "第16章",
+      "section": "第16章",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
+      "detail": "根据题目准备具体片段，选择概念、指出文本证据、解释关系或艺术效果；集中作答后统一批改。\n【本次题目】结合《祝福》，从社会历史与文本两个角度评价作品，以具体语句支持判断",
+      "phase": "first",
+      "blockId": "five26:2026-12-16:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20196,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [
+        "theory26:2026-12-16:1"
+      ],
+      "sourceLocation": "童庆炳第五版第16章",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-17:1",
+      "sourceId": "theory26:2026-12-17:1",
+      "course": "文学理论",
+      "type": "综合论证题",
+      "displayType": "综合论证题",
+      "title": "结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
+      "date": "2026-12-16",
+      "plannedDate": "2026-12-16",
+      "chapter": "综合训练",
+      "section": "综合训练",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "结合作品完成计时综合论证，反馈后修改；按已存2024年693 Word题要求不少于1000字。\n【本次题目】结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
+      "detail": "结合作品完成计时综合论证，反馈后修改；按已存2024年693 Word题要求不少于1000字。\n【本次题目】结合材料和阅读作品，论述文学、语言与生命的关系（计时完成，不少于1000字）",
+      "phase": "first",
+      "blockId": "five26:2026-12-16:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20199,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "已提供693真题与前序章节",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-18:1",
+      "sourceId": "theory26:2026-12-18:1",
+      "course": "文学理论",
+      "type": "论述题",
+      "displayType": "论述题",
+      "title": "根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
+      "date": "2026-12-17",
+      "plannedDate": "2026-12-17",
+      "chapter": "综合训练",
+      "section": "综合训练",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
+      "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】根据批改意见修改“文学、语言与生命的关系”，补足观点、作品证据与理论解释",
+      "phase": "first",
+      "blockId": "five26:2026-12-17:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20224,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "已提供693真题与前序章节",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-18:2",
+      "sourceId": "theory26:2026-12-18:2",
+      "course": "文学理论",
+      "type": "论述题",
+      "displayType": "论述题",
+      "title": "从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
+      "date": "2026-12-17",
+      "plannedDate": "2026-12-17",
+      "chapter": "综合训练",
+      "section": "综合训练",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
+      "detail": "围绕题目建立中心观点、具体作品证据和理论解释，按题名要求完成提纲、主体段或修改稿。\n【本次题目】从语言、言语、文学、科学、图像、作者、文本、读者中选三个关键词，结合作品列换题提纲",
+      "phase": "first",
+      "blockId": "five26:2026-12-17:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20225,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "已提供693真题与前序章节",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
+    },
+    {
+      "id": "theory26:2026-12-18:3",
+      "sourceId": "theory26:2026-12-18:3",
+      "course": "文学理论",
+      "type": "综合检测",
+      "displayType": "综合检测",
+      "title": "第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
+      "date": "2026-12-17",
+      "plannedDate": "2026-12-17",
+      "chapter": "综合训练",
+      "section": "综合训练",
+      "book": "童庆炳《文学理论教程》第五版，结合已提供笔记与真题",
+      "scope": "集中检查概念辨认、材料分析和关系论证，统一批改并整理错点。\n【本次题目】第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
+      "detail": "集中检查概念辨认、材料分析和关系论证，统一批改并整理错点。\n【本次题目】第六至十六章概念辨认、材料分析与关系论证；联系前五章完成错点查漏",
+      "phase": "first",
+      "blockId": "five26:2026-12-17:文学理论",
+      "theoryBlock": true,
+      "noAutoReview": true,
+      "reviewIntervals": [
+        1,
+        7
+      ],
+      "order": 20226,
+      "scopeVersion": 1,
+      "revision": "five-courses-20261208-before18-v1",
+      "hideEstimate": true,
+      "reviewProposal": false,
+      "knownReview": false,
+      "requiredTaskIds": [],
+      "sourceLocation": "已提供693真题与前序章节",
+      "basis": "根据教材与用户确认的学习安排设计；材料分析与跨章训练包含自编任务。",
+      "fiveCourseBlock": true,
+      "recallEligible": false
     }
   ],
   "candidates": [
@@ -242066,10 +241299,25 @@
     "notes": "1—4套仅确认重点整理已生成，不自动标记背熟。5—8套页码待上传整理；完成“取得重点整理”后才开放本套背诵。"
   },
   "theoryRevision": {
-    "revision": "theory-understanding-20261206-v1",
-    "effectiveDate": "2026-12-06",
-    "endDate": "2026-12-18",
+    "revision": "theory-groups-20261211",
+    "effectiveDate": "2026-12-11",
+    "endDate": "2026-12-14",
     "scheduledTaskIds": [
+      "theory-group-20261211:1",
+      "theory-group-20261211:2",
+      "theory-group-20261211:3",
+      "theory-group-20261211:4"
+    ],
+    "retiredTaskIds": [
+      "v4:T:learn:20e631bf35a81d9",
+      "v4:T:learn:4e3345a779f2c02",
+      "v4:T:learn:7bc4935ab87ad16",
+      "v4:T:learn:d0798fccbda139e",
+      "v4:T:learn:e2d25a8c3c16d16",
+      "v4:T:learn:e81c84ad6fd1365",
+      "v5:supplement-331",
+      "v5:supplement-332",
+      "v5:supplement-333",
       "theory26:2026-12-06:1",
       "theory26:2026-12-06:2",
       "v3:learn:r2-366",
@@ -242125,353 +241373,47 @@
       "theory26:2026-12-18:2",
       "theory26:2026-12-18:3"
     ],
-    "retiredTaskIds": [
-      "v4:T:learn:20e631bf35a81d9",
-      "v4:T:learn:4e3345a779f2c02",
-      "v4:T:learn:7bc4935ab87ad16",
-      "v4:T:learn:d0798fccbda139e",
-      "v4:T:learn:e2d25a8c3c16d16",
-      "v4:T:learn:e81c84ad6fd1365",
-      "v5:supplement-331",
-      "v5:supplement-332",
-      "v5:supplement-333"
-    ],
     "schedule": [
       {
-        "id": "theory26:2026-12-06:1",
-        "date": "2026-12-06"
-      },
-      {
-        "id": "theory26:2026-12-06:2",
-        "date": "2026-12-06"
-      },
-      {
-        "id": "v3:learn:r2-366",
-        "date": "2026-12-06"
-      },
-      {
-        "id": "theory26:2026-12-06:4",
-        "date": "2026-12-06"
-      },
-      {
-        "id": "theory26:2026-12-07:1",
-        "date": "2026-12-07"
-      },
-      {
-        "id": "theory26:2026-12-07:2",
-        "date": "2026-12-07"
-      },
-      {
-        "id": "v3:learn:r2-100",
-        "date": "2026-12-07"
-      },
-      {
-        "id": "v5:supplement-328",
-        "date": "2026-12-07"
-      },
-      {
-        "id": "theory26:2026-12-07:5",
-        "date": "2026-12-07"
-      },
-      {
-        "id": "theory26:2026-12-08:1",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "theory26:2026-12-08:2",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "v3:learn:r2-101",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "v3:learn:r2-105",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "v3:learn:r2-106",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "v3:learn:r2-166",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "theory26:2026-12-09:1",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "theory26:2026-12-09:2",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "v5:supplement-329",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "v3:learn:r2-108",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "theory26:2026-12-10:1",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "theory26:2026-12-10:2",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-167",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v4:T:learn:65b893b0700cbae",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v4:T:learn:7fb103c1581f2da",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-367",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "theory26:2026-12-10:7",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "theory26:2026-12-11:1",
+        "id": "theory-group-20261211:1",
         "date": "2026-12-11"
       },
       {
-        "id": "theory26:2026-12-11:2",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "v3:learn:r2-168",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "v4:T:learn:0db722a52bc977d",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "theory26:2026-12-12:1",
+        "id": "theory-group-20261211:2",
         "date": "2026-12-12"
       },
       {
-        "id": "theory26:2026-12-12:2",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "theory26:2026-12-12:3",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "theory26:2026-12-13:1",
+        "id": "theory-group-20261211:3",
         "date": "2026-12-13"
       },
       {
-        "id": "theory26:2026-12-13:2",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "v3:learn:r2-198",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "v3:learn:r2-103",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "theory26:2026-12-13:5",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "theory26:2026-12-14:1",
+        "id": "theory-group-20261211:4",
         "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-14:2",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "v3:learn:r2-200",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-15:1",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "theory26:2026-12-15:2",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:67eb4ff7d286bde",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:4fb6c1f23df290f",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:4d5ba75186ffae1",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "theory26:2026-12-16:1",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "theory26:2026-12-16:2",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "v3:learn:r2-205",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "v4:T:learn:147c8c49578361a",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "theory26:2026-12-17:1",
-        "date": "2026-12-17"
-      },
-      {
-        "id": "theory26:2026-12-18:1",
-        "date": "2026-12-18"
-      },
-      {
-        "id": "theory26:2026-12-18:2",
-        "date": "2026-12-18"
-      },
-      {
-        "id": "theory26:2026-12-18:3",
-        "date": "2026-12-18"
       }
     ],
     "blocks": [
       {
-        "date": "2026-12-06",
-        "taskIds": [
-          "theory26:2026-12-06:1",
-          "theory26:2026-12-06:2",
-          "v3:learn:r2-366",
-          "theory26:2026-12-06:4"
-        ]
-      },
-      {
-        "date": "2026-12-07",
-        "taskIds": [
-          "theory26:2026-12-07:1",
-          "theory26:2026-12-07:2",
-          "v3:learn:r2-100",
-          "v5:supplement-328",
-          "theory26:2026-12-07:5"
-        ]
-      },
-      {
-        "date": "2026-12-08",
-        "taskIds": [
-          "theory26:2026-12-08:1",
-          "theory26:2026-12-08:2",
-          "v3:learn:r2-101",
-          "v3:learn:r2-105",
-          "v3:learn:r2-106",
-          "v3:learn:r2-166"
-        ]
-      },
-      {
-        "date": "2026-12-09",
-        "taskIds": [
-          "theory26:2026-12-09:1",
-          "theory26:2026-12-09:2",
-          "v5:supplement-329",
-          "v3:learn:r2-108"
-        ]
-      },
-      {
-        "date": "2026-12-10",
-        "taskIds": [
-          "theory26:2026-12-10:1",
-          "theory26:2026-12-10:2",
-          "v3:learn:r2-167",
-          "v4:T:learn:65b893b0700cbae",
-          "v4:T:learn:7fb103c1581f2da",
-          "v3:learn:r2-367",
-          "theory26:2026-12-10:7"
-        ]
-      },
-      {
         "date": "2026-12-11",
         "taskIds": [
-          "theory26:2026-12-11:1",
-          "theory26:2026-12-11:2",
-          "v3:learn:r2-168",
-          "v4:T:learn:0db722a52bc977d"
+          "theory-group-20261211:1"
         ]
       },
       {
         "date": "2026-12-12",
         "taskIds": [
-          "theory26:2026-12-12:1",
-          "theory26:2026-12-12:2",
-          "theory26:2026-12-12:3"
+          "theory-group-20261211:2"
         ]
       },
       {
         "date": "2026-12-13",
         "taskIds": [
-          "theory26:2026-12-13:1",
-          "theory26:2026-12-13:2",
-          "v3:learn:r2-198",
-          "v3:learn:r2-103",
-          "theory26:2026-12-13:5"
+          "theory-group-20261211:3"
         ]
       },
       {
         "date": "2026-12-14",
         "taskIds": [
-          "theory26:2026-12-14:1",
-          "theory26:2026-12-14:2",
-          "v3:learn:r2-200"
-        ]
-      },
-      {
-        "date": "2026-12-15",
-        "taskIds": [
-          "theory26:2026-12-15:1",
-          "theory26:2026-12-15:2",
-          "v4:T:learn:67eb4ff7d286bde",
-          "v4:T:learn:4fb6c1f23df290f",
-          "v4:T:learn:4d5ba75186ffae1"
-        ]
-      },
-      {
-        "date": "2026-12-16",
-        "taskIds": [
-          "theory26:2026-12-16:1",
-          "theory26:2026-12-16:2",
-          "v3:learn:r2-205",
-          "v4:T:learn:147c8c49578361a"
-        ]
-      },
-      {
-        "date": "2026-12-17",
-        "taskIds": [
-          "theory26:2026-12-17:1"
-        ]
-      },
-      {
-        "date": "2026-12-18",
-        "taskIds": [
-          "theory26:2026-12-18:1",
-          "theory26:2026-12-18:2",
-          "theory26:2026-12-18:3"
+          "theory-group-20261211:4"
         ]
       }
     ],
@@ -242479,7 +241421,7 @@
       1,
       7
     ],
-    "format": "【题型】题目",
+    "format": "按章节组合",
     "learningOrder": "章节梳理与案例理解、材料迁移、答案整理、逐步综合论证"
   },
   "ancientRevision": {
@@ -242849,22 +241791,6 @@
         "date": "2026-12-08"
       },
       {
-        "id": "theory26:2026-12-06:1",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "theory26:2026-12-06:2",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "v3:learn:r2-366",
-        "date": "2026-12-08"
-      },
-      {
-        "id": "theory26:2026-12-06:4",
-        "date": "2026-12-08"
-      },
-      {
         "id": "v4:H:learn:7ddc3d8724d31b5",
         "date": "2026-12-08"
       },
@@ -242949,26 +241875,6 @@
         "date": "2026-12-09"
       },
       {
-        "id": "theory26:2026-12-07:1",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "theory26:2026-12-07:2",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "v3:learn:r2-100",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "v5:supplement-328",
-        "date": "2026-12-09"
-      },
-      {
-        "id": "theory26:2026-12-07:5",
-        "date": "2026-12-09"
-      },
-      {
         "id": "v4:H:learn:8f1978854648cd8",
         "date": "2026-12-09"
       },
@@ -243049,30 +241955,6 @@
         "date": "2026-12-10"
       },
       {
-        "id": "theory26:2026-12-08:1",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "theory26:2026-12-08:2",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-101",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-105",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-106",
-        "date": "2026-12-10"
-      },
-      {
-        "id": "v3:learn:r2-166",
-        "date": "2026-12-10"
-      },
-      {
         "id": "v4:H:learn:59872764ec32718",
         "date": "2026-12-10"
       },
@@ -243142,22 +242024,6 @@
       },
       {
         "id": "five26:ancient:dbb815e9798692",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "theory26:2026-12-09:1",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "theory26:2026-12-09:2",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "v5:supplement-329",
-        "date": "2026-12-11"
-      },
-      {
-        "id": "v3:learn:r2-108",
         "date": "2026-12-11"
       },
       {
@@ -243233,34 +242099,6 @@
         "date": "2026-12-12"
       },
       {
-        "id": "theory26:2026-12-10:1",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "theory26:2026-12-10:2",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "v3:learn:r2-167",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "v4:T:learn:65b893b0700cbae",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "v4:T:learn:7fb103c1581f2da",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "v3:learn:r2-367",
-        "date": "2026-12-12"
-      },
-      {
-        "id": "theory26:2026-12-10:7",
-        "date": "2026-12-12"
-      },
-      {
         "id": "v4:H:learn:05c373dea837ac2",
         "date": "2026-12-12"
       },
@@ -243326,22 +242164,6 @@
       },
       {
         "id": "v4:learn:approved:B053:58ddaf75123b",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "theory26:2026-12-11:1",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "theory26:2026-12-11:2",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "v3:learn:r2-168",
-        "date": "2026-12-13"
-      },
-      {
-        "id": "v4:T:learn:0db722a52bc977d",
         "date": "2026-12-13"
       },
       {
@@ -243433,38 +242255,6 @@
         "date": "2026-12-14"
       },
       {
-        "id": "theory26:2026-12-12:1",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-12:2",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-12:3",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-13:1",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-13:2",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "v3:learn:r2-198",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "v3:learn:r2-103",
-        "date": "2026-12-14"
-      },
-      {
-        "id": "theory26:2026-12-13:5",
-        "date": "2026-12-14"
-      },
-      {
         "id": "v5:supplement-342",
         "date": "2026-12-14"
       },
@@ -243521,38 +242311,6 @@
         "date": "2026-12-15"
       },
       {
-        "id": "theory26:2026-12-14:1",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "theory26:2026-12-14:2",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v3:learn:r2-200",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "theory26:2026-12-15:1",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "theory26:2026-12-15:2",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:67eb4ff7d286bde",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:4fb6c1f23df290f",
-        "date": "2026-12-15"
-      },
-      {
-        "id": "v4:T:learn:4d5ba75186ffae1",
-        "date": "2026-12-15"
-      },
-      {
         "id": "v4:H:learn:e809d33972eb80f",
         "date": "2026-12-15"
       },
@@ -243602,26 +242360,6 @@
       },
       {
         "id": "v3:learn:r2-332",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "theory26:2026-12-16:1",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "theory26:2026-12-16:2",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "v3:learn:r2-205",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "v4:T:learn:147c8c49578361a",
-        "date": "2026-12-16"
-      },
-      {
-        "id": "theory26:2026-12-17:1",
         "date": "2026-12-16"
       },
       {
@@ -243721,18 +242459,6 @@
         "date": "2026-12-17"
       },
       {
-        "id": "theory26:2026-12-18:1",
-        "date": "2026-12-17"
-      },
-      {
-        "id": "theory26:2026-12-18:2",
-        "date": "2026-12-17"
-      },
-      {
-        "id": "theory26:2026-12-18:3",
-        "date": "2026-12-17"
-      },
-      {
         "id": "v5:supplement-343",
         "date": "2026-12-17"
       },
@@ -243771,6 +242497,22 @@
       {
         "id": "v4:F:learn:5debe0796b58e80",
         "date": "2026-12-17"
+      },
+      {
+        "id": "theory-group-20261211:1",
+        "date": "2026-12-11"
+      },
+      {
+        "id": "theory-group-20261211:2",
+        "date": "2026-12-12"
+      },
+      {
+        "id": "theory-group-20261211:3",
+        "date": "2026-12-13"
+      },
+      {
+        "id": "theory-group-20261211:4",
+        "date": "2026-12-14"
       }
     ],
     "scheduledTaskIds": [
@@ -243780,10 +242522,6 @@
       "five26:ancient:75069e45da712f",
       "v4:learn:approved:B033:e3dd13d8b555",
       "five26:ancient:222b441c5fcf03",
-      "theory26:2026-12-06:1",
-      "theory26:2026-12-06:2",
-      "v3:learn:r2-366",
-      "theory26:2026-12-06:4",
       "v4:H:learn:7ddc3d8724d31b5",
       "v5:supplement-335",
       "v5:supplement-336",
@@ -243805,11 +242543,6 @@
       "v5:repair-20",
       "five26:ancient:aaa3922865ba65",
       "five26:ancient:440682ffada675",
-      "theory26:2026-12-07:1",
-      "theory26:2026-12-07:2",
-      "v3:learn:r2-100",
-      "v5:supplement-328",
-      "theory26:2026-12-07:5",
       "v4:H:learn:8f1978854648cd8",
       "v4:H:learn:82aa5594718236b",
       "v5:supplement-337",
@@ -243830,12 +242563,6 @@
       "five26:ancient:55f085b1ffd097",
       "v3:learn:r2-172",
       "v3:learn:r2-173",
-      "theory26:2026-12-08:1",
-      "theory26:2026-12-08:2",
-      "v3:learn:r2-101",
-      "v3:learn:r2-105",
-      "v3:learn:r2-106",
-      "v3:learn:r2-166",
       "v4:H:learn:59872764ec32718",
       "v4:H:learn:177f6f4ad224a88",
       "v5:repair-87",
@@ -243854,10 +242581,6 @@
       "v3:learn:r2-178",
       "v5:repair-23",
       "five26:ancient:dbb815e9798692",
-      "theory26:2026-12-09:1",
-      "theory26:2026-12-09:2",
-      "v5:supplement-329",
-      "v3:learn:r2-108",
       "v5:supplement-338",
       "v5:supplement-339",
       "v4:H:learn:bd5429ba779c319",
@@ -243876,13 +242599,6 @@
       "v3:learn:r2-180",
       "v4:C:learn:5a627b72eebeb09",
       "v4:C:learn:e550c545aa3b701",
-      "theory26:2026-12-10:1",
-      "theory26:2026-12-10:2",
-      "v3:learn:r2-167",
-      "v4:T:learn:65b893b0700cbae",
-      "v4:T:learn:7fb103c1581f2da",
-      "v3:learn:r2-367",
-      "theory26:2026-12-10:7",
       "v4:H:learn:05c373dea837ac2",
       "v4:H:learn:905dac204c22b4c",
       "v3:learn:r2-329",
@@ -243900,10 +242616,6 @@
       "v3:learn:r2-232",
       "v3:learn:r2-259",
       "v4:learn:approved:B053:58ddaf75123b",
-      "theory26:2026-12-11:1",
-      "theory26:2026-12-11:2",
-      "v3:learn:r2-168",
-      "v4:T:learn:0db722a52bc977d",
       "v3:learn:r2-326",
       "v4:H:learn:c509ff7b6e1b1e6",
       "v3:learn:r2-330",
@@ -243926,14 +242638,6 @@
       "v3:learn:r2-265",
       "five26:ancient:f162f4f429172c",
       "v4:C:learn:16eea6bebee3d68",
-      "theory26:2026-12-12:1",
-      "theory26:2026-12-12:2",
-      "theory26:2026-12-12:3",
-      "theory26:2026-12-13:1",
-      "theory26:2026-12-13:2",
-      "v3:learn:r2-198",
-      "v3:learn:r2-103",
-      "theory26:2026-12-13:5",
       "v5:supplement-342",
       "v4:H:learn:c93dda2687d0d37",
       "v5:repair-125",
@@ -243948,14 +242652,6 @@
       "v3:learn:r2-292",
       "v4:C:learn:c556bd3aa8aef35",
       "v3:learn:r2-325",
-      "theory26:2026-12-14:1",
-      "theory26:2026-12-14:2",
-      "v3:learn:r2-200",
-      "theory26:2026-12-15:1",
-      "theory26:2026-12-15:2",
-      "v4:T:learn:67eb4ff7d286bde",
-      "v4:T:learn:4fb6c1f23df290f",
-      "v4:T:learn:4d5ba75186ffae1",
       "v4:H:learn:e809d33972eb80f",
       "v4:H:learn:6132656f97039f6",
       "v3:learn:r2-299",
@@ -243969,11 +242665,6 @@
       "five26:ancient:662d0ac83fecb6",
       "v4:C:learn:1efc1f9df0af968",
       "v3:learn:r2-332",
-      "theory26:2026-12-16:1",
-      "theory26:2026-12-16:2",
-      "v3:learn:r2-205",
-      "v4:T:learn:147c8c49578361a",
-      "theory26:2026-12-17:1",
       "v4:H:learn:aa47e8150cc3630",
       "v4:H:learn:7df8eac1a6aa5cd",
       "v4:H:learn:d3b6ad0b5a8bfd6",
@@ -243998,9 +242689,6 @@
       "v3:learn:r2-345",
       "v3:learn:r2-348",
       "five26:ancient:8147df079db9e6",
-      "theory26:2026-12-18:1",
-      "theory26:2026-12-18:2",
-      "theory26:2026-12-18:3",
       "v5:supplement-343",
       "v5:supplement-344",
       "v5:supplement-345",
@@ -244010,7 +242698,11 @@
       "v5:supplement-318",
       "v5:repair-103",
       "v5:repair-130",
-      "v4:F:learn:5debe0796b58e80"
+      "v4:F:learn:5debe0796b58e80",
+      "theory-group-20261211:1",
+      "theory-group-20261211:2",
+      "theory-group-20261211:3",
+      "theory-group-20261211:4"
     ],
     "retiredTaskIds": [
       "v3:learn:r2-155",
@@ -244028,26 +242720,27 @@
       "v5:repair-79"
     ],
     "format": "【题型】题目",
-    "count": 237,
+    "count": 187,
     "courseCounts": {
       "古代文学": 71,
-      "文学理论": 54,
+      "文学理论": 4,
       "现代汉语": 29,
       "现当代文学": 68,
       "外国文学": 15
     },
     "dailyCounts": {
-      "2026-12-08": 24,
-      "2026-12-09": 24,
-      "2026-12-10": 24,
-      "2026-12-11": 24,
-      "2026-12-12": 24,
-      "2026-12-13": 24,
-      "2026-12-14": 23,
-      "2026-12-15": 23,
-      "2026-12-16": 24,
-      "2026-12-17": 23
+      "2026-12-08": 20,
+      "2026-12-09": 19,
+      "2026-12-10": 18,
+      "2026-12-11": 21,
+      "2026-12-12": 18,
+      "2026-12-13": 21,
+      "2026-12-14": 16,
+      "2026-12-15": 15,
+      "2026-12-16": 19,
+      "2026-12-17": 20
     },
     "note": "五科新学与训练按确认日期推进，全部截止12月17日；未完成保留原日并可手动调整，复习按实际完成日生成。"
-  }
+  },
+  "theoryChapterGroupsRevision": "theory-groups-20261211"
 }
